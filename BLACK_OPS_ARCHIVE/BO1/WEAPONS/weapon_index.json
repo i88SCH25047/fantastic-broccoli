@@ -1,0 +1,1138 @@
+[
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/AK-47.md",
+    "title": "Call of Duty: Black Ops (2010) - AK-47",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 13849,
+    "sha256": "f8eac41de383b5c16707d7ccc472a762da7027b379bf956f52f5e8ea0d129e1e"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/AUG_(rifle).md",
+    "title": "Call of Duty: Black Ops (2010) - AUG (rifle)",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 13907,
+    "sha256": "cb335a83f103ee46968bf7e8061fa2779f5bb5f057ab3c8f15bb892655114150"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/Commando_(weapon).md",
+    "title": "Call of Duty: Black Ops (2010) - Commando (weapon)",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 10983,
+    "sha256": "d96f904775d563158ea0c7c36a69acbd32a1ee5358da10496df9f493712593be"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/Enfield.md",
+    "title": "Call of Duty: Black Ops (2010) - Enfield",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 4773,
+    "sha256": "ce524e04420eae7c7d9dca869d96cd832ea117e4552c7bff1c06499a7cbeac37"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/FAL.md",
+    "title": "Call of Duty: Black Ops (2010) - FAL",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 13908,
+    "sha256": "a1696b93af37faf138979c276277e4b0598f4289d787d16bfba5c0293c836bec"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/FAMAS.md",
+    "title": "Call of Duty: Black Ops (2010) - FAMAS",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 13909,
+    "sha256": "d2140dd0c9e2175adae9a47c339dbab9679ed85f4aa64ffacb13cafd117c881e"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/G11.md",
+    "title": "Call of Duty: Black Ops (2010) - G11",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 7431,
+    "sha256": "025ed4f3810ed78f2d4a3c2c95a6f8778c2e2dced418dd705d20419955a4a8a1"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/Galil.md",
+    "title": "Call of Duty: Black Ops (2010) - Galil",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 13927,
+    "sha256": "d421efffde0e69348b1cbccad67ba5a9bc41435a1c7fd465f57a53ce24dcc947"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/Gewehr_43.md",
+    "title": "Call of Duty: Black Ops (2010) - Gewehr 43",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 12445,
+    "sha256": "3e13eeef9ce1e153a114f20329995823ad9f96955ba8beb81e504ad465bcb693"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/M14.md",
+    "title": "Call of Duty: Black Ops (2010) - M14",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 13917,
+    "sha256": "0065f99b12013e06bba3f22c4f72e8ee98c508632cef3369febfca9091b42f6f"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/M16.md",
+    "title": "Call of Duty: Black Ops (2010) - M16",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 13915,
+    "sha256": "5154113cd031135ea86059983e0ff11cf85cd4a7ba4b7a9c52ae7e2933dc4459"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/M1_Carbine.md",
+    "title": "Call of Duty: Black Ops (2010) - M1 Carbine",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 9288,
+    "sha256": "a3a0501727914a9b62bc67707085e0b678598f779be4658621e9410df8605d47"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/M1_Garand.md",
+    "title": "Call of Duty: Black Ops (2010) - M1 Garand",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 13952,
+    "sha256": "aad067042499eb6a5384d9cef0137b84c1cb5c4a8d5fcbd3c9a654973a440089"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Assault_Rifles/STG-44.md",
+    "title": "Call of Duty: Black Ops (2010) - STG-44",
+    "category": "Assault_Rifles",
+    "game": "BO1",
+    "bytes": 13867,
+    "sha256": "f1aeebcc6f4dbe55f963763c5da4af91cc9f5db21b1c71c1ab320d68c929c01b"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/ACOG_Scope.md",
+    "title": "Call of Duty: Black Ops (2010) - ACOG Scope",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 13855,
+    "sha256": "869eee549f02d62b4354267f553b725eee1ea74e9dbfeb1d2ad4534f625cbdef"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Bipod.md",
+    "title": "Call of Duty: Black Ops (2010) - Bipod",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 12565,
+    "sha256": "1689929161bdc4092705405abba13d7b87837756d016e8fb19a7dcfdd5c7ec11"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Dragon's_Breath.md",
+    "title": "Call of Duty: Black Ops (2010) - Dragon's Breath",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 9946,
+    "sha256": "eff04637c12027a86ef3c38c54f8b6577a9943b8dfa24d29da38219690a33cb0"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Dual_Mags.md",
+    "title": "Call of Duty: Black Ops (2010) - Dual Mags",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 7663,
+    "sha256": "0d8fdc83cc2efe6e48590cd3eb6a4deb5731b92327bc42cb8b382e57aa2e5878"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Dual_Wield.md",
+    "title": "Call of Duty: Black Ops (2010) - Dual Wield",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 13846,
+    "sha256": "30c49be91442722db1adeccfd2b298d42d6e913c34c67b0a72f39b75f055ca54"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Explosive_Tip.md",
+    "title": "Call of Duty: Black Ops (2010) - Explosive Tip",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 5106,
+    "sha256": "b8ae4d993f842389cbd3b4d198eba89cbf9480284b31085d430da11b0cf71a88"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Extended_Mags.md",
+    "title": "Call of Duty: Black Ops (2010) - Extended Mags",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 13893,
+    "sha256": "6b83bd63ff422ca2ee2fb930813c57ec1a249005dc52b7e987364b5e1ad1e124"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Flamethrower_(attachment).md",
+    "title": "Call of Duty: Black Ops (2010) - Flamethrower (attachment)",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 7640,
+    "sha256": "684dac73fb492d208a58b5fc082df88e844b0b9ad187afda29748dc66df05125"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Flashlight.md",
+    "title": "Call of Duty: Black Ops (2010) - Flashlight",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 3501,
+    "sha256": "90557f84502b3dec8288b4aaad8e37524f166c20c38eb01d97a168de0dc8af4b"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Full-Auto_Upgrade.md",
+    "title": "Call of Duty: Black Ops (2010) - Full-Auto Upgrade",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 4570,
+    "sha256": "bdb45717e554ac8d5d92cb02f91054d54955619f51254244d3470d2bd2e754cd"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/GP-25.md",
+    "title": "Call of Duty: Black Ops (2010) - GP-25",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 9423,
+    "sha256": "b2f2428122678e96ce73f6cec40fd5d10620f53b2ea5b873c148a6f828cf0b6c"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Grenade_Launcher.md",
+    "title": "Call of Duty: Black Ops (2010) - Grenade Launcher",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 13936,
+    "sha256": "4c3f4f69ab718a52f0b0305581623b3bdcd80c392d240eb12f51441147da622a"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Grip.md",
+    "title": "Call of Duty: Black Ops (2010) - Grip",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 13826,
+    "sha256": "7dfbf4c9bc566e0d708bc540312be2e06efac30117a7628d2d373e6e010f6f9f"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Infrared_Scope.md",
+    "title": "Call of Duty: Black Ops (2010) - Infrared Scope",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 4028,
+    "sha256": "6b0c417006359fda44ee7d7cfcf9fdba23088f3945f9eb7c9f0e04630839e35d"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Low_Power_Scope.md",
+    "title": "Call of Duty: Black Ops (2010) - Low Power Scope",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 3162,
+    "sha256": "bd22432c1afb1bb849ce717a4ff2121fe87cbaf57c3d69167434295ecf41d9d7"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/M203.md",
+    "title": "Call of Duty: Black Ops (2010) - M203",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 13863,
+    "sha256": "8cc9685e1e010df8fcccb86cf395bd2772edeb586e538dd3ee152a871e6f8e27"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Rapid_Fire.md",
+    "title": "Call of Duty: Black Ops (2010) - Rapid Fire",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 13704,
+    "sha256": "93193483466d1749b4cbef5b50d2dff3c03880e3c11818a1798b67e65a2d8824"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Red_Dot_Sight.md",
+    "title": "Call of Duty: Black Ops (2010) - Red Dot Sight",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 10594,
+    "sha256": "2c07c103185e13f642c97b17f201a8e710f7b5d7634a47413452a71e86cdbad4"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Reflex_Sight.md",
+    "title": "Call of Duty: Black Ops (2010) - Reflex Sight",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 7305,
+    "sha256": "ec265b8cedf3d3ca3b2973bbdc1c7c4b9f99b79c9ac6ce601cf8a06bb647e740"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/SUSAT.md",
+    "title": "Call of Duty: Black Ops (2010) - SUSAT",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 2837,
+    "sha256": "59f11960dc01c64c5fd63ed3ee2637330460168ccefead4fc3a7824f371ea3c4"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Sawed-Off.md",
+    "title": "Call of Duty: Black Ops (2010) - Sawed-Off",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 6082,
+    "sha256": "3150bf5e68c632aea0e31ee6a9a8164fa67a84c22367e0bd31e79f63ede8e8d0"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Shotgun_(attachment).md",
+    "title": "Call of Duty: Black Ops (2010) - Shotgun (attachment)",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 13989,
+    "sha256": "4806ceca735b6e774aa02672642c18a046ee3e6796c73eeb959c8e905b4e81cc"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Silencer.md",
+    "title": "Call of Duty: Black Ops (2010) - Silencer",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 13858,
+    "sha256": "e0b9ae9e941c042e41486d5f7254e2a4964b9cc34f5adf6cb7bf64b4a8c12a9c"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Sniper_Scope.md",
+    "title": "Call of Duty: Black Ops (2010) - Sniper Scope",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 5412,
+    "sha256": "55db8d4243dc86fb869dffb29d8bd98c43081ec8cea63aa19c70762bd611efb5"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Snub_Nose.md",
+    "title": "Call of Duty: Black Ops (2010) - Snub Nose",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 2935,
+    "sha256": "26d88dca6bf44df747a6fb3e8f09459f84cfdcc2baac65e774a6b015c9f29836"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Speed_Loader.md",
+    "title": "Call of Duty: Black Ops (2010) - Speed Loader",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 3111,
+    "sha256": "577cd54f805a6f4fc022919b9e7295a86b5e5f7afce86d516a5c87b85c00ae03"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Swarovski_Scope.md",
+    "title": "Call of Duty: Black Ops (2010) - Swarovski Scope",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 4487,
+    "sha256": "300b661c4537b0f4b497a980d4e7db82ec615259cdd6af7f9a53205cb01518f8"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Tishina.md",
+    "title": "Call of Duty: Black Ops (2010) - Tishina",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 2176,
+    "sha256": "65f322a9d8176f3e5376d7160fc43c653dc4821c0323e49834f71eace5512bdc"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Upgraded_Iron_Sights.md",
+    "title": "Call of Duty: Black Ops (2010) - Upgraded Iron Sights",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 2589,
+    "sha256": "a4620c4249558f1c5fef5eb31fac6f2d61ddd469cd10dc6b9b4d020a8a6970e8"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Attachments/Variable_Zoom.md",
+    "title": "Call of Duty: Black Ops (2010) - Variable Zoom",
+    "category": "Attachments",
+    "game": "BO1",
+    "bytes": 9688,
+    "sha256": "166627ef49aaf84c2644f0b92687f8197a2087ec2c4c2dfba33f954eb12b200a"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Cut_Weapons/.357_Magnum.md",
+    "title": "Call of Duty: Black Ops (2010) - .357 Magnum",
+    "category": "Cut_Weapons",
+    "game": "BO1",
+    "bytes": 12196,
+    "sha256": "cd357efd1b4397cd4c7e469730616e56e265ffb884582658a665305257c816b1"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Cut_Weapons/Carcano_M1938.md",
+    "title": "Call of Duty: Black Ops (2010) - Carcano M1938",
+    "category": "Cut_Weapons",
+    "game": "BO1",
+    "bytes": 2178,
+    "sha256": "725983511d627e66a56b2615499ed8bd12e7fac12798495e1d85034fc38c15bc"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Cut_Weapons/Dirty_Harry.md",
+    "title": "Call of Duty: Black Ops (2010) - Dirty Harry",
+    "category": "Cut_Weapons",
+    "game": "BO1",
+    "bytes": 3601,
+    "sha256": "2f93433162812436a25d57f21414b87537bc42552bbf3546630cd0b5c05d58ee"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Cut_Weapons/MP5.md",
+    "title": "Call of Duty: Black Ops (2010) - MP5",
+    "category": "Cut_Weapons",
+    "game": "BO1",
+    "bytes": 13835,
+    "sha256": "c84578d06ec0e24a988500c43533b601704b66c8982121561d34ca5c7d7b320f"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Cut_Weapons/RPD.md",
+    "title": "Call of Duty: Black Ops (2010) - RPD",
+    "category": "Cut_Weapons",
+    "game": "BO1",
+    "bytes": 13825,
+    "sha256": "4f6eb9f05d438378d00915670cbe567866b9f696848efeb06e4dae5eeef54b8e"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Handguns/ASP_(weapon).md",
+    "title": "Call of Duty: Black Ops (2010) - ASP (weapon)",
+    "category": "Handguns",
+    "game": "BO1",
+    "bytes": 5319,
+    "sha256": "cf1538a6bbbfc22aa2e5b5616a719fb2e4fd429372099ab14ebc7371609cbcf7"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Handguns/CZ75.md",
+    "title": "Call of Duty: Black Ops (2010) - CZ75",
+    "category": "Handguns",
+    "game": "BO1",
+    "bytes": 10697,
+    "sha256": "890f433c5173cfb332d37943b46988c5faf4f5caf9b6cc34862d4ddc5ec7a5d7"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Handguns/M1911Black_Ops.md",
+    "title": "Call of Duty: Black Ops (2010) - M1911/Black Ops",
+    "category": "Handguns",
+    "game": "BO1",
+    "bytes": 13902,
+    "sha256": "5845c8d6c2d2d624b81dae2758ab391e6b96c6f7c76cf88b3c159c8a2d2cc4dd"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Handguns/Makarov_(weapon).md",
+    "title": "Call of Duty: Black Ops (2010) - Makarov (weapon)",
+    "category": "Handguns",
+    "game": "BO1",
+    "bytes": 13892,
+    "sha256": "314704f6538ea45879cf1f6b0a3ef1681dedf8a4ca84fa36347e9ea3c4fc5ecd"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Handguns/Python.md",
+    "title": "Call of Duty: Black Ops (2010) - Python",
+    "category": "Handguns",
+    "game": "BO1",
+    "bytes": 13310,
+    "sha256": "1e7004d34c2faf1f5d42660841dc7ffd21dc464b0e896ed190720a79df4d5b01"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Handguns/Tokarev_TT-33.md",
+    "title": "Call of Duty: Black Ops (2010) - Tokarev TT-33",
+    "category": "Handguns",
+    "game": "BO1",
+    "bytes": 6983,
+    "sha256": "fdd7335207ce086dbcd56aede8e5c09478482c9f8004b0c54b8fe077a2153d77"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Handguns/Walther_P38.md",
+    "title": "Call of Duty: Black Ops (2010) - Walther P38",
+    "category": "Handguns",
+    "game": "BO1",
+    "bytes": 2639,
+    "sha256": "b894429dd9dfb935b6c77199e6c04088484993f277c449c7e438640a3edfaf4d"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Launchers/China_Lake.md",
+    "title": "Call of Duty: Black Ops (2010) - China Lake",
+    "category": "Launchers",
+    "game": "BO1",
+    "bytes": 10832,
+    "sha256": "46e4db5ad72cbbe76b5b820517fc80cb331c03b60590401db67a5d65da8dc895"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Launchers/M72_LAW.md",
+    "title": "Call of Duty: Black Ops (2010) - M72 LAW",
+    "category": "Launchers",
+    "game": "BO1",
+    "bytes": 9062,
+    "sha256": "609272c8916a1168621e4900a94c779c6b006591b821ea34ef2bf9ad85b60879"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Launchers/Panzerschreck.md",
+    "title": "Call of Duty: Black Ops (2010) - Panzerschreck",
+    "category": "Launchers",
+    "game": "BO1",
+    "bytes": 7492,
+    "sha256": "a01e6d0a4a86b1a1a1e151ad52ea057f638663e18a9f52e7bd076de2fde16959"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Launchers/RPG-7.md",
+    "title": "Call of Duty: Black Ops (2010) - RPG-7",
+    "category": "Launchers",
+    "game": "BO1",
+    "bytes": 13853,
+    "sha256": "8151151d0f439eb3047e4a643f07966992d7931818734b59cef3d84bd4961c69"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Launchers/Strela-3.md",
+    "title": "Call of Duty: Black Ops (2010) - Strela-3",
+    "category": "Launchers",
+    "game": "BO1",
+    "bytes": 6488,
+    "sha256": "6100796bbe1190a51ef51e08e3cbbf777a4619113e538983cb0bbbb58815db9c"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Light_Machine_Guns/BAR.md",
+    "title": "Call of Duty: Black Ops (2010) - BAR",
+    "category": "Light_Machine_Guns",
+    "game": "BO1",
+    "bytes": 12924,
+    "sha256": "75b7d9df56ae4fc25d8db0a9de663aab00d7a6c1cc74248f1ed7eefe97ecd8c7"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Light_Machine_Guns/FG42.md",
+    "title": "Call of Duty: Black Ops (2010) - FG42",
+    "category": "Light_Machine_Guns",
+    "game": "BO1",
+    "bytes": 12699,
+    "sha256": "bd4551afc6417155febc17ea42b0cbeadad02dc64c8ee83d5a0d13b07d287e18"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Light_Machine_Guns/HK21.md",
+    "title": "Call of Duty: Black Ops (2010) - HK21",
+    "category": "Light_Machine_Guns",
+    "game": "BO1",
+    "bytes": 11085,
+    "sha256": "3a032acf823f670d92fbfa79aae735b41da0c8d7b1d3e763751984dd5f03f2a4"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Light_Machine_Guns/M60.md",
+    "title": "Call of Duty: Black Ops (2010) - M60",
+    "category": "Light_Machine_Guns",
+    "game": "BO1",
+    "bytes": 13850,
+    "sha256": "5cde24c5b217bbc1f58d4ad6b1b6003664204015d4eb35f1a919164f05cd782f"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Light_Machine_Guns/RPK.md",
+    "title": "Call of Duty: Black Ops (2010) - RPK",
+    "category": "Light_Machine_Guns",
+    "game": "BO1",
+    "bytes": 13889,
+    "sha256": "0edb97e3d3c3f60d4fb1cb7b176dcbb45dc9553f9bbbb2788523aafebd505a34"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Light_Machine_Guns/Stoner_63.md",
+    "title": "Call of Duty: Black Ops (2010) - Stoner 63",
+    "category": "Light_Machine_Guns",
+    "game": "BO1",
+    "bytes": 11006,
+    "sha256": "dfb029062aa7431348e317148d0a4aa4b52343c7bb4b683f7a4d1512cb52c9e4"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/Anti-Aircraft_gun.md",
+    "title": "Call of Duty: Black Ops (2010) - Anti-Aircraft gun",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 5692,
+    "sha256": "bb04acf0b3e75221b9697cec0364f20c99c63b9adc8353f528ef04bb45487035"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/Auto_Turret.md",
+    "title": "Call of Duty: Black Ops (2010) - Auto Turret",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 1181,
+    "sha256": "5034be6d6df0a1c8bd54913b55d3eeb6b55659825c8b1689103a78146337f8bd"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/DShK.md",
+    "title": "Call of Duty: Black Ops (2010) - DShK",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 6209,
+    "sha256": "49195268e627cde3a3f74e2ffa731fd4ceac69463060c56a115a675609e88324"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/M249_SAW.md",
+    "title": "Call of Duty: Black Ops (2010) - M249 SAW",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 13947,
+    "sha256": "602e0ccde14e571084fb16c9378c5b394fd4a1c1b82269ec481c2f6957f080a0"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/M45_Quadmount.md",
+    "title": "Call of Duty: Black Ops (2010) - M45 Quadmount",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 3115,
+    "sha256": "aacafd0a6423b88dcad956aa07d93e418e042ae7578d2a823948dfe83619e49a"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/MG42.md",
+    "title": "Call of Duty: Black Ops (2010) - MG42",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 13860,
+    "sha256": "ecf6bb4d4ab73aa3f4f3372b494386213b73092024be5f1d89fb5ededa68319a"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/Minigun.md",
+    "title": "Call of Duty: Black Ops (2010) - Minigun",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 13931,
+    "sha256": "ac8a8851b49991846becbaa0358d6ddca4d20ad024b2f5fac3f0be6a7b4517b7"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/Mk_19.md",
+    "title": "Call of Duty: Black Ops (2010) - Mk 19",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 3361,
+    "sha256": "0755a8e957342efc9aa48c9059964e8542ef09fc76a24ef23df8d4a061676ad8"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/SAM.md",
+    "title": "Call of Duty: Black Ops (2010) - SAM",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 4049,
+    "sha256": "68508d9ce0abdd0f58e6efee31a53ee70994652dd5c218baf67890647d74a24d"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/TOW_Missile.md",
+    "title": "Call of Duty: Black Ops (2010) - TOW Missile",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 2370,
+    "sha256": "c04d9a939a5e4b4093b4ed9825beeea602251654158edcde5ad9f5b3ca3be3e0"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/Turret.md",
+    "title": "Call of Duty: Black Ops (2010) - Turret",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 6175,
+    "sha256": "9a39d1fd132287f1e1dbd1505b629ec6e7295aab6ead76b85ec796deb7fd081f"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/Type_92.md",
+    "title": "Call of Duty: Black Ops (2010) - Type 92",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 2501,
+    "sha256": "5b849ad04015eb0713aa37d399a2a245de77530ce708f78904acc98ff4cd07bb"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Mounted_Weapons/ZPU-4.md",
+    "title": "Call of Duty: Black Ops (2010) - ZPU-4",
+    "category": "Mounted_Weapons",
+    "game": "BO1",
+    "bytes": 3450,
+    "sha256": "a0529fc1e8ab41f5daccf5d38ffde290fcf5ce674cce2c786f81997a31cd084b"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Shotguns/Double-Barreled_Shotgun.md",
+    "title": "Call of Duty: Black Ops (2010) - Double-Barreled Shotgun",
+    "category": "Shotguns",
+    "game": "BO1",
+    "bytes": 11228,
+    "sha256": "545397a5d36837133c4d5b6f99c73608e56e488a3b17ddfa6826dcafd6d5db85"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Shotguns/HS-10.md",
+    "title": "Call of Duty: Black Ops (2010) - HS-10",
+    "category": "Shotguns",
+    "game": "BO1",
+    "bytes": 5914,
+    "sha256": "13349ec165d955d311831e73e379b8c18440d90936a9a1073a0a439d2c185e93"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Shotguns/KS-23.md",
+    "title": "Call of Duty: Black Ops (2010) - KS-23",
+    "category": "Shotguns",
+    "game": "BO1",
+    "bytes": 3841,
+    "sha256": "e87602677fc07c922e997161057188b7ea0aea777237e251813a491c086caebd"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Shotguns/M1897_Trench_Gun.md",
+    "title": "Call of Duty: Black Ops (2010) - M1897 Trench Gun",
+    "category": "Shotguns",
+    "game": "BO1",
+    "bytes": 10415,
+    "sha256": "bc1b7f64a2ffd479a503005772c1b1197bf87aadb89e7cfc747525efdc2f7795"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Shotguns/Model_1887.md",
+    "title": "Call of Duty: Black Ops (2010) - Model 1887",
+    "category": "Shotguns",
+    "game": "BO1",
+    "bytes": 13616,
+    "sha256": "3e0f312864edf6b07715abcb90a7aa0d4686f531990699ce861ec31fab1f658c"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Shotguns/Olympia.md",
+    "title": "Call of Duty: Black Ops (2010) - Olympia",
+    "category": "Shotguns",
+    "game": "BO1",
+    "bytes": 13854,
+    "sha256": "d372aaa0451683c6d3177ddd21253d8b4a389ec5580a369fcaa08f87fd470fa7"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Shotguns/SPAS-12.md",
+    "title": "Call of Duty: Black Ops (2010) - SPAS-12",
+    "category": "Shotguns",
+    "game": "BO1",
+    "bytes": 13899,
+    "sha256": "dbf96fafe3cf7a84339f50e7cb8e190c8274a0091ed0b5812a93382efdf001d5"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Shotguns/Stakeout_(shotgun).md",
+    "title": "Call of Duty: Black Ops (2010) - Stakeout (shotgun)",
+    "category": "Shotguns",
+    "game": "BO1",
+    "bytes": 11011,
+    "sha256": "31df30e29578aff27893e55c45084df63f353bd6383e4bf610d251da56345a41"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Default_Weapon.md",
+    "title": "Call of Duty: Black Ops (2010) - Default Weapon",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 8186,
+    "sha256": "5c21653ae1cae316a31ec774439f75cb207bbc5c170b41f41b30bb1fbdbae057"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Fugassi_Mine.md",
+    "title": "Call of Duty: Black Ops (2010) - Fugassi Mine",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 1884,
+    "sha256": "3b4e958943177d2f7dd5e95fb489c01f293409d64e475affe2d9de447c1fa47d"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Garrote_Wire.md",
+    "title": "Call of Duty: Black Ops (2010) - Garrote Wire",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 2669,
+    "sha256": "4a390498c4bbbefc1f8d18c04070f7d4554916a7e46c636d23e2761d6ccc9eae"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Grenade_Bags.md",
+    "title": "Call of Duty: Black Ops (2010) - Grenade Bags",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 3464,
+    "sha256": "9fa90d736a1b23a0c6741409fa86ffaf447e896b1473024d22b6daf36373f729"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Hands.md",
+    "title": "Call of Duty: Black Ops (2010) - Hands",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 2027,
+    "sha256": "5cfac8bb99f16888eb2fb6a246303782c093a02977b38ef0fd838a2a42257797"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Harpoon.md",
+    "title": "Call of Duty: Black Ops (2010) - Harpoon",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 2226,
+    "sha256": "44354bc0f519236a02eab9602690f1b705b5f9baeb281378dae0d1f3212ee106"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/KS-23.md",
+    "title": "Call of Duty: Black Ops (2010) - KS-23",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 3867,
+    "sha256": "4cf8f3da92204db3ab14a8aff62a5d71a6ac18bb3c862bfa409623bb03ad3a06"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Karambit_Knife.md",
+    "title": "Call of Duty: Black Ops (2010) - Karambit Knife",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 6811,
+    "sha256": "a900667a69f341e3e4d7a205b0db8fe52d90692bc54b853e1314d623aef64496"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/MP40.md",
+    "title": "Call of Duty: Black Ops (2010) - MP40",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 13862,
+    "sha256": "2e6b6e1e30d19c12e7149b63e0dec875fe0bdf02cb44575513a6e057a1c3a22a"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Machete.md",
+    "title": "Call of Duty: Black Ops (2010) - Machete",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 8240,
+    "sha256": "9a423d214ebed4ac705421784a7eb48e9263cb4c2df37904aa4422b8d22cb498"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Model_1887.md",
+    "title": "Call of Duty: Black Ops (2010) - Model 1887",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 13642,
+    "sha256": "63072ac6bfa31dfb0c43674c2f9266e46003eedd659c2bddb47bdb08e14ccaec"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Molotov_Cocktail.md",
+    "title": "Call of Duty: Black Ops (2010) - Molotov Cocktail",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 13475,
+    "sha256": "4c88719881efcc8a072f59ed851459259da22290dd60aabb0a8b0ebd7586ee39"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Mortar.md",
+    "title": "Call of Duty: Black Ops (2010) - Mortar",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 4332,
+    "sha256": "7a87daaf19ba120b81bdb1eb80e29d32cc35de21bb12d5ea56e0b2c8e2c53ea7"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Mosin-Nagant.md",
+    "title": "Call of Duty: Black Ops (2010) - Mosin-Nagant",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 13467,
+    "sha256": "b2fd91396809cfdbce5bd8dba7eb1c5caf48470bc7b99a44b71dc4d9708c7e4f"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/PPSh-41.md",
+    "title": "Call of Duty: Black Ops (2010) - PPSh-41",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 13864,
+    "sha256": "ed9672296187ded8429b2d0146f6d75e094641e7f2bcb28724e9cf1d13e1dd17"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Panzerschreck.md",
+    "title": "Call of Duty: Black Ops (2010) - Panzerschreck",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 7516,
+    "sha256": "37205088271b6811381b8b8c6ea65cf0e956b9306a77f9c8b5b97686bbf294cf"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Rock.md",
+    "title": "Call of Duty: Black Ops (2010) - Rock",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 2758,
+    "sha256": "c62209400074725338fbcc5cf5b3908c0db6e2e01cb39e92dadff53ea6c8e7ef"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/SOG_Knife.md",
+    "title": "Call of Duty: Black Ops (2010) - SOG Knife",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 3642,
+    "sha256": "0385caa2b3255e3fb4fbd7248f48784b42b18289d0ed9ce5d61784e2d80a674f"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/STG-44.md",
+    "title": "Call of Duty: Black Ops (2010) - STG-44",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 13881,
+    "sha256": "0b6b2558a9d3d168c8cad7bc868d13fa1699ce42ad06e9519185bcab19453aa4"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Shiv.md",
+    "title": "Call of Duty: Black Ops (2010) - Shiv",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 3653,
+    "sha256": "a872953d7b8493d2fcba93234af8052955173219b2b3c5fa73f4215f00a3b521"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Slingshot.md",
+    "title": "Call of Duty: Black Ops (2010) - Slingshot",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 3237,
+    "sha256": "93e2eae7443ea4629f0505ede8425c0d0639a4b18b73cc309e872ad8230b02d5"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Sten.md",
+    "title": "Call of Duty: Black Ops (2010) - Sten",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 13871,
+    "sha256": "58dd5cdcb5bf718419acf574543960de218fc31ca59067d17c203178c38cb839"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Strafe_Run.md",
+    "title": "Call of Duty: Black Ops (2010) - Strafe Run",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 8140,
+    "sha256": "a8bb0ef7ae56cd296c456d048ebfd5da766c55b4cfdf070c36b4a4c304956747"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Throwing_Knife.md",
+    "title": "Call of Duty: Black Ops (2010) - Throwing Knife",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 13923,
+    "sha256": "3da49c2e0159bb2b50886d1a6f7c0530497e58a48b83393c6b78c33d2a41469e"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Thundergun.md",
+    "title": "Call of Duty: Black Ops (2010) - Thundergun",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 13978,
+    "sha256": "983129633528b2d1426aad64104b11b50f33a441d174cbd5c5aea7a26ffe5cf0"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Tokarev_TT-33.md",
+    "title": "Call of Duty: Black Ops (2010) - Tokarev TT-33",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 7009,
+    "sha256": "2097a46c0970dc8797d6ddce68f5bc4f686acaf809f61adbfb2bc1e07cc2788f"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Single_Player_Weapons/Walther_P38.md",
+    "title": "Call of Duty: Black Ops (2010) - Walther P38",
+    "category": "Single_Player_Weapons",
+    "game": "BO1",
+    "bytes": 2665,
+    "sha256": "aec7edc934b72d918a97d6c60cb481872cc1bc5798608672a4a4c3d72a8a0773"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Sniper_Rifles/Arisaka.md",
+    "title": "Call of Duty: Black Ops (2010) - Arisaka",
+    "category": "Sniper_Rifles",
+    "game": "BO1",
+    "bytes": 6512,
+    "sha256": "ab9daffdf4dbd792a52d25c4cc38d294232a41a1c61aafeb8c0063565051917a"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Sniper_Rifles/Dragunov.md",
+    "title": "Call of Duty: Black Ops (2010) - Dragunov",
+    "category": "Sniper_Rifles",
+    "game": "BO1",
+    "bytes": 13872,
+    "sha256": "e56f36650918249915f239ad278c63d12912785787b254d70586409992ab2774"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Sniper_Rifles/Kar98k.md",
+    "title": "Call of Duty: Black Ops (2010) - Kar98k",
+    "category": "Sniper_Rifles",
+    "game": "BO1",
+    "bytes": 3148,
+    "sha256": "b1f36c1856891cc607a13fda9ed1d78e6b228de3d60e6f1247625b968c707c6e"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Sniper_Rifles/L96A1.md",
+    "title": "Call of Duty: Black Ops (2010) - L96A1",
+    "category": "Sniper_Rifles",
+    "game": "BO1",
+    "bytes": 13906,
+    "sha256": "4ebb84506dd20eb0d7a146d93f691b036dedfe36432c71be92525983e7355780"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Sniper_Rifles/Mosin-Nagant.md",
+    "title": "Call of Duty: Black Ops (2010) - Mosin-Nagant",
+    "category": "Sniper_Rifles",
+    "game": "BO1",
+    "bytes": 13451,
+    "sha256": "c013a86de3d3580733c51f40579277f920d13246d8288c84c77cff8fd614b86d"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Sniper_Rifles/PSG1.md",
+    "title": "Call of Duty: Black Ops (2010) - PSG1",
+    "category": "Sniper_Rifles",
+    "game": "BO1",
+    "bytes": 4677,
+    "sha256": "d79fa01e57fd1e615a67a5b96dcdc828798460dcc57fc43251831179eb1dfb85"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Sniper_Rifles/WA2000.md",
+    "title": "Call of Duty: Black Ops (2010) - WA2000",
+    "category": "Sniper_Rifles",
+    "game": "BO1",
+    "bytes": 10864,
+    "sha256": "801b92b2d97463de0c57349203c5cc38fd89a74f8ffd05b767d7ace8580e4a78"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Specials/Ballistic_Knife.md",
+    "title": "Call of Duty: Black Ops (2010) - Ballistic Knife",
+    "category": "Specials",
+    "game": "BO1",
+    "bytes": 13935,
+    "sha256": "56e953d7c4f376c3348b035fb5564f4a03da878d090db23c01f43630a82bc234"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Specials/Crossbow.md",
+    "title": "Call of Duty: Black Ops (2010) - Crossbow",
+    "category": "Specials",
+    "game": "BO1",
+    "bytes": 13919,
+    "sha256": "c0058258e336f792044e6bb370a3cccd2c57cbc273d4f5af923617633359bac6"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Specials/Death_Machine_(Weapon).md",
+    "title": "Call of Duty: Black Ops (2010) - Death Machine (Weapon)",
+    "category": "Specials",
+    "game": "BO1",
+    "bytes": 13977,
+    "sha256": "b42633b24f3f2ce3ce355f16ad2a71fa9b6ebba9181d16f4928e58b7cc3bb301"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Specials/Grim_Reaper.md",
+    "title": "Call of Duty: Black Ops (2010) - Grim Reaper",
+    "category": "Specials",
+    "game": "BO1",
+    "bytes": 9685,
+    "sha256": "6f0d494de18c75ccbefc7f2fe8bcb31cf320a914b73e3a1f591f9cafab4d4790"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Specials/Valkyrie_Rockets.md",
+    "title": "Call of Duty: Black Ops (2010) - Valkyrie Rockets",
+    "category": "Specials",
+    "game": "BO1",
+    "bytes": 10341,
+    "sha256": "cdc599673b8b3422682a4cf9686e41f03d4776380e25d07832ccb0d5ebe8a2fb"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/AK-74u.md",
+    "title": "Call of Duty: Black Ops (2010) - AK-74u",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 13873,
+    "sha256": "f8b031b45608ea3b571fb4d2503c370e75903014a7be6e6ecfe774a76177fce5"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/Kiparis.md",
+    "title": "Call of Duty: Black Ops (2010) - Kiparis",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 13428,
+    "sha256": "b30a3bb7fc187e19f97b96da8e3c6ef5ba26fba091d0ea6fec2d599e220983cd"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/MAC11.md",
+    "title": "Call of Duty: Black Ops (2010) - MAC11",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 5702,
+    "sha256": "b716af1c66ca596b0f8bb249ae351b3718e5a9dd524de75dcf8c4461d2cb18d1"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/MP40.md",
+    "title": "Call of Duty: Black Ops (2010) - MP40",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 13850,
+    "sha256": "a1d65ed335347fe6c8f6d23dfaaccba3866727138b955d7291c7452fe9adc2c0"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/MP5K.md",
+    "title": "Call of Duty: Black Ops (2010) - MP5K",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 9458,
+    "sha256": "82604c944feb7a92319d8b6e9214e7cad9db154130b3cf651fc6b88c1ebcbbdd"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/MPL.md",
+    "title": "Call of Duty: Black Ops (2010) - MPL",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 6628,
+    "sha256": "69ea328d3e7572fb734cbf26dbeb0dc3503555c65658f8eb77dee3c9235624cc"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/PM63.md",
+    "title": "Call of Duty: Black Ops (2010) - PM63",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 12361,
+    "sha256": "c0b311171abc6c05a7e7b0cd7b59f4c0b99f16840079f71bed2e4297ce308278"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/PPSh-41.md",
+    "title": "Call of Duty: Black Ops (2010) - PPSh-41",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 13852,
+    "sha256": "765195d9ab6737fec52635e86a283fbad9520df9bb67cb343de4dc0ba6f17fc2"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/Skorpion.md",
+    "title": "Call of Duty: Black Ops (2010) - Skorpion",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 13440,
+    "sha256": "0a071b6a4bf2414a6dba31115630a6094e0812f489bea5e446754c313bb958c7"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/Spectre_(weapon).md",
+    "title": "Call of Duty: Black Ops (2010) - Spectre (weapon)",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 11234,
+    "sha256": "9c9eaab8c2963f22fe02aa4468eec1ef00b1e91d983a8f962ed1aeec2f3a2be8"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/Sten.md",
+    "title": "Call of Duty: Black Ops (2010) - Sten",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 13859,
+    "sha256": "ffdcfbc39b97da3b2ca9b0678003c06d4f8171000194ba4518748383e7e82408"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/Thompson_(weapon).md",
+    "title": "Call of Duty: Black Ops (2010) - Thompson (weapon)",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 5618,
+    "sha256": "158a44253c8060f68b49176329283ea29c36eef0bc66e485e4991b2a56b35c3c"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/Type_100.md",
+    "title": "Call of Duty: Black Ops (2010) - Type 100",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 13938,
+    "sha256": "ddd46266223e5121a35fe9c644c446f18ab3aee6838cff944e83fa900bf38490"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Submachine_Guns/Uzi.md",
+    "title": "Call of Duty: Black Ops (2010) - Uzi",
+    "category": "Submachine_Guns",
+    "game": "BO1",
+    "bytes": 13814,
+    "sha256": "a65f4abce8b29706ec1aa1e591d0c528a55b7575ccf7a733f78b51bf9a399021"
+  },
+  {
+    "filepath": "BO1/WEAPONS/Unusable_Weapons/Path_of_Sorrows.md",
+    "title": "Call of Duty: Black Ops (2010) - Path of Sorrows",
+    "category": "Unusable_Weapons",
+    "game": "BO1",
+    "bytes": 13316,
+    "sha256": "1f3eabc50a7119cce2b04949ea1682f0aafbf3c75314b670edf863edc9454492"
+  }
+]

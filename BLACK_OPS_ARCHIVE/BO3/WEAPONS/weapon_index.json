@@ -1,0 +1,850 @@
+[
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/AN-94.md",
+    "title": "Call of Duty: Black Ops III (2015) - AN-94",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 13919,
+    "sha256": "be764708d7ad8e3948083d59fa4e50100bdb24e2b541bf656a472de3913a99a8"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/FFAR.md",
+    "title": "Call of Duty: Black Ops III (2015) - FFAR",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 13556,
+    "sha256": "0ed8efcece6603e856e3bdad8d5c1e64b9accc8c15070e2000298c2909ebfacb"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/Galil.md",
+    "title": "Call of Duty: Black Ops III (2015) - Galil",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 13802,
+    "sha256": "d76e7fea031d0c5fcb4675828cca892ed141edefc2d98b3e2e1c181f240300b6"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/HVK-30.md",
+    "title": "Call of Duty: Black Ops III (2015) - HVK-30",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 12507,
+    "sha256": "0694fc31ec4eaea79116bcdf0082c98d9eb9782cb12399ca7708119336295db8"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/ICR-1.md",
+    "title": "Call of Duty: Black Ops III (2015) - ICR-1",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 12848,
+    "sha256": "caa879804e1d7b8838fcd5107df6183b56ef6866c77c4816e500fba3b2eb0701"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/KN-44.md",
+    "title": "Call of Duty: Black Ops III (2015) - KN-44",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 13637,
+    "sha256": "1605d0557da7d7f19e79f8e774191db8d484bf5c93194a94e7af966428c535bd"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/LV8_Basilisk.md",
+    "title": "Call of Duty: Black Ops III (2015) - LV8 Basilisk",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 3952,
+    "sha256": "90fcef57f8856313092efc2917a6e5614271d0095d395ac4b4b9a5fc5e7924d4"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/M14.md",
+    "title": "Call of Duty: Black Ops III (2015) - M14",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 13921,
+    "sha256": "42106687912afe618dc01fcfc9bca0452c7497da064bce2c72fa37abde02db8e"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/M16.md",
+    "title": "Call of Duty: Black Ops III (2015) - M16",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 13909,
+    "sha256": "53092b1b542d675ec869314f41e2f3c7c200c06d23b1bfd9b94868319c1d8b8d"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/M8A7.md",
+    "title": "Call of Duty: Black Ops III (2015) - M8A7",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 6226,
+    "sha256": "c718d8755bfc7cfc1f18f7fce8c74d7567d11ff644be2e14155d04deec6ed5a6"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/MX_Garand.md",
+    "title": "Call of Duty: Black Ops III (2015) - MX Garand",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 7722,
+    "sha256": "41736991f380147fe19c5a47c840bff5ebe60dfa42983f764c25b5a37e626cdd"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/Man-O-War.md",
+    "title": "Call of Duty: Black Ops III (2015) - Man-O-War",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 13507,
+    "sha256": "c051eddcab93fa843eaf27f7a7598fae646e2cb1deb7bd221c501c66350d63ef"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/Peacekeeper_MK2.md",
+    "title": "Call of Duty: Black Ops III (2015) - Peacekeeper MK2",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 11760,
+    "sha256": "1edd4a3de794d28e6b1bd1ee268b3de3f06ce1711420f73ecd92872725b43fa3"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/STG-44.md",
+    "title": "Call of Duty: Black Ops III (2015) - STG-44",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 13918,
+    "sha256": "60665d935e64cdbef42620314485f74023b2c9b05d9603492b260441de8b7cd3"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/Sheiva.md",
+    "title": "Call of Duty: Black Ops III (2015) - Sheiva",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 10808,
+    "sha256": "b131d6b89073964f64ddcc1badd1e5a107d0cf85bac4f7958408f1a97d265a81"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Assault_Rifles/XR-2.md",
+    "title": "Call of Duty: Black Ops III (2015) - XR-2",
+    "category": "Assault_Rifles",
+    "game": "BO3",
+    "bytes": 4351,
+    "sha256": "74cbb60dc93a48e32490a041f79b65cf61c3de213ac61b988ab209ad7bad5fac"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Adjustable_Stock.md",
+    "title": "Call of Duty: Black Ops III (2015) - Adjustable Stock",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 2687,
+    "sha256": "ad6eb67416f2ffaf11ebf68a1ee97f55e93a855957db55e74346fca42bdd22ca"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/BOA_3.md",
+    "title": "Call of Duty: Black Ops III (2015) - BOA 3",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 1887,
+    "sha256": "446f0e10db5e7e21eef77fec5ee20cae5546adc918ab6fa6fa898d3d8802e86c"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Ballistics_CPU.md",
+    "title": "Call of Duty: Black Ops III (2015) - Ballistics CPU",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 2900,
+    "sha256": "b227e2c79f2a807ee42576d9c962733c3fcc8f2a6101f438b5e7da3c51ae82da"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Bayonet.md",
+    "title": "Call of Duty: Black Ops III (2015) - Bayonet",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 8579,
+    "sha256": "5215c63ea154961e41f3885c9e4e2d05f0859b4bef9afc3f4e10a89eaeaef9e8"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Dual_Wield.md",
+    "title": "Call of Duty: Black Ops III (2015) - Dual Wield",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 13854,
+    "sha256": "52bf0471119cdfb5ff5bc44f11f2bb399e17d8dde0b4d1bb70f20c67c0fb3eb9"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/ELO.md",
+    "title": "Call of Duty: Black Ops III (2015) - ELO",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 2715,
+    "sha256": "a773b207b5690a0d0e6458d2ea825e7cb3d5bcbdf4551fd25de88560f854173f"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Extended_Mags.md",
+    "title": "Call of Duty: Black Ops III (2015) - Extended Mags",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 12121,
+    "sha256": "08db73d389b788b10b04ed0a0e7369fb8c265dfeaaa06aa44bd392d9253d48fb"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/FMJ.md",
+    "title": "Call of Duty: Black Ops III (2015) - FMJ",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 6746,
+    "sha256": "1a66d61263b9f95db57359cc3a04373fa4f35a7f0a4ce0d1622ea6d52f7f3866"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Grip.md",
+    "title": "Call of Duty: Black Ops III (2015) - Grip",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 10488,
+    "sha256": "a2182df546865757476638e40fd39e47ff3677740f42b695313f247a5a9f2717"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/High_Caliber.md",
+    "title": "Call of Duty: Black Ops III (2015) - High Caliber",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 5043,
+    "sha256": "5cd2e1bb856ba7ae74a8fdc77a3d5b27b4d31d0ac63eb9ffd11b9344c92e3989"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/LRx3.md",
+    "title": "Call of Duty: Black Ops III (2015) - LRx3",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 1346,
+    "sha256": "7a221681f9b93773e1a9ac49ef7bbbc4ba6c9c8738abff4cceb5b2c42d65d8da"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Laser_Sight.md",
+    "title": "Call of Duty: Black Ops III (2015) - Laser Sight",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 7644,
+    "sha256": "7434501b082637c63ca9e5e83499b6223d6e469b429631e88fd39517d7713239"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Quickdraw_Handle.md",
+    "title": "Call of Duty: Black Ops III (2015) - Quickdraw Handle",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 6103,
+    "sha256": "ccb5ca7cf462b27eb5c7dc3b6463dc16d74b137c1530b322e13d403cc0b4b185"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Rapid_Fire.md",
+    "title": "Call of Duty: Black Ops III (2015) - Rapid Fire",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 13712,
+    "sha256": "cc9d6dd3ba58498acb2d48efa4524aad6892ba0561be1e3efae15e6bdc0ef3a4"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Recon_Sight.md",
+    "title": "Call of Duty: Black Ops III (2015) - Recon Sight",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 3121,
+    "sha256": "cd43880dda283d63468ebfe63f4d4f30844309cd61a1854f0128e901d145602d"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Reflex_Sight.md",
+    "title": "Call of Duty: Black Ops III (2015) - Reflex Sight",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 4456,
+    "sha256": "095344025ddafff7c9003ff43ecdc16d1b4d7263db128fccebbc690bcee358fe"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Sniper_(attachment).md",
+    "title": "Call of Duty: Black Ops III (2015) - Sniper (attachment)",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 1283,
+    "sha256": "1e7325d8282e61a8b0cce297e60ef638ed89f1ba44846be283234240048ee22e"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Thermal_Scope.md",
+    "title": "Call of Duty: Black Ops III (2015) - Thermal Scope",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 6251,
+    "sha256": "048ecab79f14dd565c22097c14acf255a89a326ff8b6196b1fc217d7eba2e489"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Tri_Bolt.md",
+    "title": "Call of Duty: Black Ops III (2015) - Tri Bolt",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 2842,
+    "sha256": "844aaf26493d12767cb60a3e9655ca898b0ff2d527209fd874630d0468bb990d"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Attachments/Varix_3.md",
+    "title": "Call of Duty: Black Ops III (2015) - Varix 3",
+    "category": "Attachments",
+    "game": "BO3",
+    "bytes": 2217,
+    "sha256": "7878e531463c295490a077e8bb7c425ffdc114394be07bc8e58c47333276313b"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Cut_Weapons/Chaser.md",
+    "title": "Call of Duty: Black Ops III (2015) - Chaser",
+    "category": "Cut_Weapons",
+    "game": "BO3",
+    "bytes": 1427,
+    "sha256": "695498993ff2a626e0a15dad2da02d3e6edfa746fe7fe86a1ab4d16e55b0d984"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Cut_Weapons/M27.md",
+    "title": "Call of Duty: Black Ops III (2015) - M27",
+    "category": "Cut_Weapons",
+    "game": "BO3",
+    "bytes": 3396,
+    "sha256": "025087548a42b1d8ff09ca090cddce96fb3e2f9cde9e374edcf3f326dfb23436"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Cut_Weapons/MP7.md",
+    "title": "Call of Duty: Black Ops III (2015) - MP7",
+    "category": "Cut_Weapons",
+    "game": "BO3",
+    "bytes": 13874,
+    "sha256": "8f713747cc4e985ba6a937ce18026b416d1bef62d6419db62824234d2b8f36ae"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Cut_Weapons/ROBOT_GUN.md",
+    "title": "Call of Duty: Black Ops III (2015) - ROBOT GUN",
+    "category": "Cut_Weapons",
+    "game": "BO3",
+    "bytes": 1978,
+    "sha256": "668d646b4fa92f0626de66ec04efad8ae25d9b26312948d6cb56efa4a792813b"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Cut_Weapons/Remington_870_MCS.md",
+    "title": "Call of Duty: Black Ops III (2015) - Remington 870 MCS",
+    "category": "Cut_Weapons",
+    "game": "BO3",
+    "bytes": 12211,
+    "sha256": "5bd0250ae77a13bce67c723cd09c41377e8ebf45c46874e326f918af31bc636d"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Handguns/Annihilator.md",
+    "title": "Call of Duty: Black Ops III (2015) - Annihilator",
+    "category": "Handguns",
+    "game": "BO3",
+    "bytes": 10994,
+    "sha256": "0768c6da3fe4f14dc6dda59e0c5dedfeedd3ade5c2d9526524b40b2f64ead5e0"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Handguns/Bloodhound.md",
+    "title": "Call of Duty: Black Ops III (2015) - Bloodhound",
+    "category": "Handguns",
+    "game": "BO3",
+    "bytes": 3754,
+    "sha256": "d43fab084330e27b7d53970862e0e06c507dee0a0137e4e7b7b1da3c71592b80"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Handguns/L-CAR_9.md",
+    "title": "Call of Duty: Black Ops III (2015) - L-CAR 9",
+    "category": "Handguns",
+    "game": "BO3",
+    "bytes": 8210,
+    "sha256": "c13c059fbf0cb35a83c7bf193d975f29ed8384a0a37d4f0c54d9185bdeed90bc"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Handguns/M1911Black_Ops.md",
+    "title": "Call of Duty: Black Ops III (2015) - M1911/Black Ops",
+    "category": "Handguns",
+    "game": "BO3",
+    "bytes": 13911,
+    "sha256": "1888a8e592e95374bbcd3108d6c95e9a7860bed2e7a6a6364fd34abaffed7066"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Handguns/MR6.md",
+    "title": "Call of Duty: Black Ops III (2015) - MR6",
+    "category": "Handguns",
+    "game": "BO3",
+    "bytes": 11821,
+    "sha256": "a51347c7057da8c68681ecf2d62ea8b12238aa7517febc2cee80578808a9c446"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Handguns/Marshal_16.md",
+    "title": "Call of Duty: Black Ops III (2015) - Marshal 16",
+    "category": "Handguns",
+    "game": "BO3",
+    "bytes": 5331,
+    "sha256": "3b1026000860f1955e1981c6d56fe6cf5b666cc80a2afc78f4d3555e50124e53"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Handguns/RK5.md",
+    "title": "Call of Duty: Black Ops III (2015) - RK5",
+    "category": "Handguns",
+    "game": "BO3",
+    "bytes": 9196,
+    "sha256": "58cf880476b70c294f0eef455953f05b796d07f7cc284877bd2eef5f428bf0bc"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Handguns/Rift_E9.md",
+    "title": "Call of Duty: Black Ops III (2015) - Rift E9",
+    "category": "Handguns",
+    "game": "BO3",
+    "bytes": 3156,
+    "sha256": "647fc4f3ce44fdcd70fff87e65574c8c0e9ac1bdbd6be09790d3133d2a6762fd"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Launchers/BlackCell_(launcher).md",
+    "title": "Call of Duty: Black Ops III (2015) - BlackCell (launcher)",
+    "category": "Launchers",
+    "game": "BO3",
+    "bytes": 4407,
+    "sha256": "871dfe91b3b521d7a7e7765435fd1e7b47f3fb133e76dbf47797ff4bc15cfe10"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Launchers/China_Lake.md",
+    "title": "Call of Duty: Black Ops III (2015) - China Lake",
+    "category": "Launchers",
+    "game": "BO3",
+    "bytes": 3959,
+    "sha256": "b472100f485e9b4d33202518301d1c1875e61ce6beb1784f9ae9928e885ab6a7"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Launchers/L4_Siege.md",
+    "title": "Call of Duty: Black Ops III (2015) - L4 Siege",
+    "category": "Launchers",
+    "game": "BO3",
+    "bytes": 5422,
+    "sha256": "fb9424233101d648671c6b159b682cf60bc2c6093a2d17d2f66aba7acf4dc84a"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Launchers/War_Machine.md",
+    "title": "Call of Duty: Black Ops III (2015) - War Machine",
+    "category": "Launchers",
+    "game": "BO3",
+    "bytes": 13881,
+    "sha256": "1452005d94b3981f9a7a95f4eaf8d04813689a9bc36f54d547913b50320c6d10"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Launchers/XM-53.md",
+    "title": "Call of Duty: Black Ops III (2015) - XM-53",
+    "category": "Launchers",
+    "game": "BO3",
+    "bytes": 4745,
+    "sha256": "3bc1fec3d2b0da3bccb9e2b617a639b9b4bd8893be935e29a26b8f03992f4519"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Light_Machine_Guns/48_Dredge.md",
+    "title": "Call of Duty: Black Ops III (2015) - 48 Dredge",
+    "category": "Light_Machine_Guns",
+    "game": "BO3",
+    "bytes": 12988,
+    "sha256": "50ffea3f6214582d15b8e75b462be2f770768fa068b5010d3972a0dbd173ccab"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Light_Machine_Guns/BRM.md",
+    "title": "Call of Duty: Black Ops III (2015) - BRM",
+    "category": "Light_Machine_Guns",
+    "game": "BO3",
+    "bytes": 9508,
+    "sha256": "7e287f3af31b9b5ef3589579167b8dcae9d4be978478a5ff889daf40ad3e152b"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Light_Machine_Guns/Dingo.md",
+    "title": "Call of Duty: Black Ops III (2015) - Dingo",
+    "category": "Light_Machine_Guns",
+    "game": "BO3",
+    "bytes": 8070,
+    "sha256": "116fdba55a5cc47853a8e07b12dfc883e4e4abbb426a9819747af9c3e9534561"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Light_Machine_Guns/Gorgon.md",
+    "title": "Call of Duty: Black Ops III (2015) - Gorgon",
+    "category": "Light_Machine_Guns",
+    "game": "BO3",
+    "bytes": 11135,
+    "sha256": "6d95116c74e51978e42ab004387ad06b54cd594ef87394d4894b93aa683274bc"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Light_Machine_Guns/R70_Ajax.md",
+    "title": "Call of Duty: Black Ops III (2015) - R70 Ajax",
+    "category": "Light_Machine_Guns",
+    "game": "BO3",
+    "bytes": 3318,
+    "sha256": "ebb22993a038cd5dc3768be7fa3a10264ccaced903921d720a88dc0c2959bee4"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Light_Machine_Guns/RPK.md",
+    "title": "Call of Duty: Black Ops III (2015) - RPK",
+    "category": "Light_Machine_Guns",
+    "game": "BO3",
+    "bytes": 10690,
+    "sha256": "3f93d3a5904f9e966431765ff38465e0fad0d6ede76fc1b3d4ad4d2c45279530"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Mounted_Weapons/MG34.md",
+    "title": "Call of Duty: Black Ops III (2015) - MG34",
+    "category": "Mounted_Weapons",
+    "game": "BO3",
+    "bytes": 6763,
+    "sha256": "8f2cf88eae2ce08b21342263cade4cceea5075104255c291465528d065cd5d02"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Mounted_Weapons/MG42.md",
+    "title": "Call of Duty: Black Ops III (2015) - MG42",
+    "category": "Mounted_Weapons",
+    "game": "BO3",
+    "bytes": 13868,
+    "sha256": "9a8729058899ca6e6440f9287debef44cb80bcebaa9216aec47510300efd4501"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Shotguns/205_Brecci.md",
+    "title": "Call of Duty: Black Ops III (2015) - 205 Brecci",
+    "category": "Shotguns",
+    "game": "BO3",
+    "bytes": 5390,
+    "sha256": "180ebcbd170a5c1dd09f49909fdc7e99dfc15456056e7b19ccddfc86940c9a15"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Shotguns/Argus.md",
+    "title": "Call of Duty: Black Ops III (2015) - Argus",
+    "category": "Shotguns",
+    "game": "BO3",
+    "bytes": 11146,
+    "sha256": "78b68eae2c8cd1bd9bee3ebf99c35b98f8ca5cd76862fbb407c92fdb56ed50fc"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Shotguns/Banshii.md",
+    "title": "Call of Duty: Black Ops III (2015) - Banshii",
+    "category": "Shotguns",
+    "game": "BO3",
+    "bytes": 3959,
+    "sha256": "defe94f491dd141de1acab066660c458dafbdf416fc88a04c0516dfecb51b3f1"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Shotguns/Haymaker_12.md",
+    "title": "Call of Duty: Black Ops III (2015) - Haymaker 12",
+    "category": "Shotguns",
+    "game": "BO3",
+    "bytes": 8087,
+    "sha256": "a468548f2e24e4457dd377ac1d6d8f69d73fc09f2cc9e4203a980e787bc3c5f9"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Shotguns/KRM-262.md",
+    "title": "Call of Duty: Black Ops III (2015) - KRM-262",
+    "category": "Shotguns",
+    "game": "BO3",
+    "bytes": 12316,
+    "sha256": "6e29725097d23b9b64427891ee06e61c94c9b66bd563f6f508136f54f6b1d378"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Shotguns/Olympia.md",
+    "title": "Call of Duty: Black Ops III (2015) - Olympia",
+    "category": "Shotguns",
+    "game": "BO3",
+    "bytes": 8468,
+    "sha256": "7fcce849d1e056cf3ea2ac5d5373a0ac7193e5d05d4e0eb3e3884e396b3fad5c"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Single_Player_Weapons/Death_Machine_(Weapon).md",
+    "title": "Call of Duty: Black Ops III (2015) - Death Machine (Weapon)",
+    "category": "Single_Player_Weapons",
+    "game": "BO3",
+    "bytes": 14014,
+    "sha256": "e5091b5c7bf195797b0301ae4dd03ff4f7f41459a7f4e724856567b9970a2368"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Single_Player_Weapons/Default_Weapon.md",
+    "title": "Call of Duty: Black Ops III (2015) - Default Weapon",
+    "category": "Single_Player_Weapons",
+    "game": "BO3",
+    "bytes": 8194,
+    "sha256": "c0cf397fd0835a05913e41be4de04830aec033b987796417fd8a87d19ea202b2"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Single_Player_Weapons/Micro-Missile_Launcher.md",
+    "title": "Call of Duty: Black Ops III (2015) - Micro-Missile Launcher",
+    "category": "Single_Player_Weapons",
+    "game": "BO3",
+    "bytes": 2450,
+    "sha256": "1fcf55ba21bce52ad5059ea66e5de154a02d9e1f80a200edc9aa475a7c7c5d8e"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Single_Player_Weapons/Spike_Launcher.md",
+    "title": "Call of Duty: Black Ops III (2015) - Spike Launcher",
+    "category": "Single_Player_Weapons",
+    "game": "BO3",
+    "bytes": 2047,
+    "sha256": "ac3f2610419b9ec4c169335f3a13a0e4537a57d58b63fc9c39357acabca4036e"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Single_Player_Weapons/Stielhandgranate.md",
+    "title": "Call of Duty: Black Ops III (2015) - Stielhandgranate",
+    "category": "Single_Player_Weapons",
+    "game": "BO3",
+    "bytes": 5027,
+    "sha256": "a88ce044ea0e1819c5abfd724f5831fb9662722898deb87b7a5d4b896b601498"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Sniper_Rifles/DBSR-50.md",
+    "title": "Call of Duty: Black Ops III (2015) - DBSR-50",
+    "category": "Sniper_Rifles",
+    "game": "BO3",
+    "bytes": 2950,
+    "sha256": "e8f44f0266de82b31722ad395ff9b03319b9befa7d3e35cf6fddfd0ebb79bb84"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Sniper_Rifles/Dragoon.md",
+    "title": "Call of Duty: Black Ops III (2015) - Dragoon",
+    "category": "Sniper_Rifles",
+    "game": "BO3",
+    "bytes": 2096,
+    "sha256": "467f279fcaeaa3d8733c0d6d4c5e2fdd436249051acc642058413f0341e95182"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Sniper_Rifles/Drakon.md",
+    "title": "Call of Duty: Black Ops III (2015) - Drakon",
+    "category": "Sniper_Rifles",
+    "game": "BO3",
+    "bytes": 7065,
+    "sha256": "3ccc3729d8a85e24093f5e3247a5f99f8086899c3460881bf94d826bb3cccfb6"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Sniper_Rifles/Locus.md",
+    "title": "Call of Duty: Black Ops III (2015) - Locus",
+    "category": "Sniper_Rifles",
+    "game": "BO3",
+    "bytes": 13334,
+    "sha256": "451d4d2b5beb047fe3b8a6629730e58ecefc2b0693d194f4cb50dd13ca6ce904"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Sniper_Rifles/P-06.md",
+    "title": "Call of Duty: Black Ops III (2015) - P-06",
+    "category": "Sniper_Rifles",
+    "game": "BO3",
+    "bytes": 3796,
+    "sha256": "bdd2baafe0ce697f4bb09427dcfb10509789c4d28345436dc4e1ad7b5ed7143f"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Sniper_Rifles/RSA_Interdiction.md",
+    "title": "Call of Duty: Black Ops III (2015) - RSA Interdiction",
+    "category": "Sniper_Rifles",
+    "game": "BO3",
+    "bytes": 2289,
+    "sha256": "71c7f557fba0eaf581da0c70663af6a622a68e43d4a3d2e211998799b705ff7c"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Sniper_Rifles/SVG-100.md",
+    "title": "Call of Duty: Black Ops III (2015) - SVG-100",
+    "category": "Sniper_Rifles",
+    "game": "BO3",
+    "bytes": 6409,
+    "sha256": "fe7173913364cfab37b32f81d27ff90fea1095d8a3ff4644b14581a29c7f92c7"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Sniper_Rifles/XPR-50.md",
+    "title": "Call of Duty: Black Ops III (2015) - XPR-50",
+    "category": "Sniper_Rifles",
+    "game": "BO3",
+    "bytes": 6905,
+    "sha256": "499f9261e1376606ce90f3aa4a544593d8e4ccd18a76563db9fe21c32eaffc22"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Specials/Ballistic_Knife.md",
+    "title": "Call of Duty: Black Ops III (2015) - Ballistic Knife",
+    "category": "Specials",
+    "game": "BO3",
+    "bytes": 13948,
+    "sha256": "4137ba13736f002aee658185b1fc5c9c648dc9357ebdcf334b38a740c3ccd4c4"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Specials/D13_Sector.md",
+    "title": "Call of Duty: Black Ops III (2015) - D13 Sector",
+    "category": "Specials",
+    "game": "BO3",
+    "bytes": 9109,
+    "sha256": "920b9f2d57aaf1ae84b6b1185d7cd42b2980fb208c02167ea195745d364784ac"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Specials/Death_Machine_(Weapon).md",
+    "title": "Call of Duty: Black Ops III (2015) - Death Machine (Weapon)",
+    "category": "Specials",
+    "game": "BO3",
+    "bytes": 13988,
+    "sha256": "36aaef5bb372078ff311af14d5bb7f62b9e8713229c1daf8dc28b30f93a24822"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Specials/Micro-Missile_Launcher.md",
+    "title": "Call of Duty: Black Ops III (2015) - Micro-Missile Launcher",
+    "category": "Specials",
+    "game": "BO3",
+    "bytes": 2424,
+    "sha256": "e542a845740fc1d14d530f5f1d33e68ea3965e01fcf935b76415d7000a1d110b"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Specials/NX_ShadowClaw.md",
+    "title": "Call of Duty: Black Ops III (2015) - NX ShadowClaw",
+    "category": "Specials",
+    "game": "BO3",
+    "bytes": 6165,
+    "sha256": "a8a2af1b1c0d689f4597488259ee0d86c88efda0f90c7f0e1eaebd7042635b50"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Specials/Spike_Launcher.md",
+    "title": "Call of Duty: Black Ops III (2015) - Spike Launcher",
+    "category": "Specials",
+    "game": "BO3",
+    "bytes": 2021,
+    "sha256": "294584d389e2ca18095187b5bbbd7c9faeb3465ed83901c2b82cb8a6d9f90398"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/AK-74u.md",
+    "title": "Call of Duty: Black Ops III (2015) - AK-74u",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 13881,
+    "sha256": "25ce52549306c91f1eec6ba738b986d1faa022093cd0f9616b4a6cf69cd9ba56"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/DIY_11_Renovator.md",
+    "title": "Call of Duty: Black Ops III (2015) - DIY 11 Renovator",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 2449,
+    "sha256": "393f5f149738bcac303364eb9fbeb8f1526bf2f20ce78a7e9d40f5fdcb7e086f"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/HG_40.md",
+    "title": "Call of Duty: Black Ops III (2015) - HG 40",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 8816,
+    "sha256": "4ae987756a0ef3d9df46b6110e063a0d0aca2cb5414776a129ac2c16aaf01af3"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/HLX_4.md",
+    "title": "Call of Duty: Black Ops III (2015) - HLX 4",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 1835,
+    "sha256": "21817fb17bfc9f6730afc68b65108a2209f0871228cbf9a4448b82b03539b2e9"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/Kuda.md",
+    "title": "Call of Duty: Black Ops III (2015) - Kuda",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 7841,
+    "sha256": "69ef45830cb3962fae6154d2c27f6c88a48cbbf92fab5570ea4faa9ce2948139"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/MP40.md",
+    "title": "Call of Duty: Black Ops III (2015) - MP40",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 13849,
+    "sha256": "28e41561f01f9ef8ce5c3549cbfe6c89a1b2e29bebcc8e61364531da0f4f38ed"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/MSMC.md",
+    "title": "Call of Duty: Black Ops III (2015) - MSMC",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 6200,
+    "sha256": "13bbb908b82574acce5a771da6b3c22a5277b74632f5f06543077f744037c0e5"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/PPSh-41.md",
+    "title": "Call of Duty: Black Ops III (2015) - PPSh-41",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 13860,
+    "sha256": "0bf67c1d4a39f3b1a40a9d6c542cc73e059d043af9d49d584fbade7a4e732bed"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/Pharo.md",
+    "title": "Call of Duty: Black Ops III (2015) - Pharo",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 8433,
+    "sha256": "c9f8e3c0d14dc078236627f98afa983a7ee131f88b0132b7f11173feaed24c5a"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/Razorback_(submachine_gun).md",
+    "title": "Call of Duty: Black Ops III (2015) - Razorback (submachine gun)",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 10000,
+    "sha256": "daffcc9ed4f24887a1887b3c32b849f2ef9dd9333dde54e6bc706df10865e680"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/Sten.md",
+    "title": "Call of Duty: Black Ops III (2015) - Sten",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 12804,
+    "sha256": "0a1bc6adbd368bafea855917489cebd8967c8988305eb4a6078cd0fae37c24a9"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/VMP.md",
+    "title": "Call of Duty: Black Ops III (2015) - VMP",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 13321,
+    "sha256": "e484b4bdc17854400d11557006d7a28223d1df649bb307bd8aaa3483ca78e1c2"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/Vesper.md",
+    "title": "Call of Duty: Black Ops III (2015) - Vesper",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 9927,
+    "sha256": "7cd123593fd58dc2e5e2bad2d01ac221b16068d8157e507f50d0a008326fa9de"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Submachine_Guns/Weevil.md",
+    "title": "Call of Duty: Black Ops III (2015) - Weevil",
+    "category": "Submachine_Guns",
+    "game": "BO3",
+    "bytes": 8537,
+    "sha256": "94cf7f311d187f6f3c7b8e9b9e04829f02b0b676ed668425d7cb49c1e454402e"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Unusable_Weapons/Remington_New_Model_Army.md",
+    "title": "Call of Duty: Black Ops III (2015) - Remington New Model Army",
+    "category": "Unusable_Weapons",
+    "game": "BO3",
+    "bytes": 2326,
+    "sha256": "eb273eef9e0be6648f31de73d49263021a431aff0b309a292957a64ad2fc5a58"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Zombies_Weapons/Bootlegger.md",
+    "title": "Call of Duty: Black Ops III (2015) - Bootlegger",
+    "category": "Zombies_Weapons",
+    "game": "BO3",
+    "bytes": 3344,
+    "sha256": "a00c753001a401ac53d03ba2f75ce7c0cdcc73584b6947798bacce3527716308"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Zombies_Weapons/M1927.md",
+    "title": "Call of Duty: Black Ops III (2015) - M1927",
+    "category": "Zombies_Weapons",
+    "game": "BO3",
+    "bytes": 6417,
+    "sha256": "a4aa899b75b5d6d42bd1c8885d3c96c2f11f9436e2085449b9fa9aaf5c5c4fb3"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Zombies_Weapons/MG0815.md",
+    "title": "Call of Duty: Black Ops III (2015) - MG08/15",
+    "category": "Zombies_Weapons",
+    "game": "BO3",
+    "bytes": 2344,
+    "sha256": "c31a80764b29fb74bfc13c9bdf89495cc1f2097223d1ee2ad18b4dda8c0e4386"
+  },
+  {
+    "filepath": "BO3/WEAPONS/Zombies_Weapons/Mauser_C96.md",
+    "title": "Call of Duty: Black Ops III (2015) - Mauser C96",
+    "category": "Zombies_Weapons",
+    "game": "BO3",
+    "bytes": 6520,
+    "sha256": "9a9dc6e3e8e9c8289a4952fc9bcf6b926a7bc830652369699e268544a6e5cf99"
+  }
+]

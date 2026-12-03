@@ -1,0 +1,319 @@
+# Call of Duty: Black Ops III (2015) - PPSh-41
+
+| Field | Value |
+|---|---|
+| Archive path | BLACK_OPS_ARCHIVE/BO3/WEAPONS/Submachine_Guns/PPSh-41.md |
+| Game / version | Call of Duty: Black Ops III (2015) |
+| Weapon category | Submachine Guns |
+| Source | [PPSh-41](https://callofduty.fandom.com/wiki/PPSh-41) |
+| Retrieved | 2026-12-03 |
+| Verification status | COLLECTED - verbatim wiki extract, not cross-checked |
+
+> Version isolation: the source section for this game was extracted.
+
+## Source extract
+
+~~~text
+## Call of Duty: Black Ops III
+### Infobox values
+|image = 300px]
+|name = PPSh (Multiplayer)
+PPSh-41 (Zombies)
+|damage = 30-16 (MP), 100-60 (ZM)
+|mult = x1.1 Head
+|class = [Submachine Gun]
+|magazine = 35 rounds (MP) (71 w/ Extended Mag)
+71 rounds (ZM)
+|zombiecost = 950 points (Mystery Box)
+|startammo = 35+105 (MP)
+|maxammo = 35+280 (MP), 71+426 (ZM)
+|reload = Standard: 2s loaded, 2.6s empty
+Extended Mag: 2.8s loaded, 3.64s empty
+|rof = 895 RPM
+|range = 400-1500
+|recoil = Low
+|pen = Low
+|fire = Automatic
+|used = Primis
+Ultimis
+|console = smg_ppsh
+
+The PPSh-41 makes its return in Call of Duty Black Ops III. It was first introduced in the map Gorod Krovi, which was released on July 12, 2016 for the Zombies mode, where it comes with a drum magazine by default. It was then introduced into multiplayer on February 7, 2017, only available through the Black Market, with a simplified name without the number 41. It uses an updated version of the Call of Duty 2 model.
+
+## Multiplayer
+The PPSh was added to the multiplayer on February 7th, 2017. The PPSh comes with a 35 round magazine by default, with the 71 round drum being added with the Extended Mags attachment. Unlike its zombies counterpart, The PPSh is held by the handguard instead of the magazine.
+
+## Zombies
+The PPSh is featured in the Zombies map [Gorod Krovi] and the remastered versions of [Verrückt] and [Shi No Numa]. It has a 71-round magazine, and is available from the [Mystery Box]. It was also previously seen on [The Giant]'s poster, being wielded by [Nikolai Belinski]. Damage output seems to be similar, if not identical, to its Call of Duty: World at War counterpart. In an interview, [Jason Blundell] stated that he copied and pasted the damage stats from Call of Duty: World at War. It seems as if recoil was slightly decreased. When paired with Double Tap Root Beer 2.0], the PPSh-41 is devastating and is arguably one of the highest damaging weapons when this is also paired with the upgraded version.
+
+When Pack-a-Punched, it becomes The Grim Reaper and retains many characteristics from its Pack-a-Punched counterpart of Call of Duty: World at War, including the 115-round magazine, though reserve ammo is slightly reduced from 700 to 690 rounds (thus becoming more appropriate since 690 is divisible by 115). It also has the ability to be re-Pack-a-Punched to gain alternate ammo types which makes it far more useful than the original variant.
+
+## PPSh-41 vs The Grim Reaper
+## Attachments
+## Optics
+*Reflex]
+*Recon]
+*[Varix 3]
+*[BOA 3]
+*[ELO]
+
+## Other
+*Quickdraw]
+*[Suppressor]
+*[Grip]
+*[Stock]
+*[Laser Sight]
+*[FMJ]
+*[Fast Mags]
+*[Long Barrel]
+*[Extended Mag]
+*[Rapid Fire]
+
+## Gallery
+PPSh |The PPSh in multiplayer
+PPSh ADS |Aiming down the sights
+PPSh Reload |Reloading the PPSh
+PPSh-41 Zombies |The PPSh-41 in Zombies mode. This model is different from the extended mag version seen in multiplayer, as it is held from the magazine instead of the handguard.
+PPSh-41 ADS Zombies |Aiming down the sights in Zombies
+PPSh-41 Zombies Reload |Reloading the PPSh-41 in Zombies
+PPSh-41 Zombies Pickup |Picking the PPSh-41 up in Zombies
+PPSh-41 Third Person |Third-person view of the PPSh-41 in Zombies
+The Grim Reaper |The Grim Reaper in first person
+
+## Videos
+Can't argue with a classic The PPSh SMG is now available in the Black Market
+
+## Call of Duty: WWII
+### Infobox values
+|image = 300px]
+|name = PPSh-41
+|damage = 30-29-19 (MP)
+|class = [Submachine Gun]
+|magazine = 35 rounds (52 w/ Extended Mag)
+|startammo = 35+105 (MP)
+|maxammo = 35+210 (MP)
+|rof = 722 RPM (769 w/ Rapid Fire)
+|fire = Automatic
+|used = Wehrmacht]
+|console = rus_ppsh41
+
+The PPSh-41 returns in [Call of Duty: WWII].
+
+## Campaign
+The PPSh-41 is used by Wehrmacht forces throughout the campaign, appearing in the missions D-Day], Collateral Damage], Battle of the Bulge] and The Rhine].
+
+## Multiplayer
+Up close, the PPSh-41 is devastating and boasts one of the fastest times-to-kill of any automatic weapon in the game. Although the RPM is significantly lower than in previous games, it is still higher than most of the SMGs in the game and is still able to score consistent four-hit-kills at close range and five-hit-kills at medium range up until 25 meters which matches most of the SMGs in the game, matching all other SMGs. Combined with the high RPM, the PPSh-41 is a force to be reckoned with at close range due to its extreme power.
+
+The PPSh-41 continues to perform well out until medium range. Although slightly obstructive, the iron sights are clean, the muzzle flash does not significantly hinder accuracy, and the recoil is very manageable, manifesting as little more than a slight upward pull. The [Reflex Sight] can be used to improve accuracy, and the Quickdraw] and [Grip] both aid in improving the weapon's handling. [Extended Mags] gives the PPSh-41 a 52-round drum mag, allowing the player to engage multiple targets at once without running out of ammo. However, the PPSh-41 is effective enough to be used very well without any attachments, making it an effective secondary if one equips the [Rifleman] training option.
+
+The PPSh-41 is available from Level 1 with the use of an Unlock Token. As such, the weapon sees frequent use in online play, especially in the War] game mode, where the majority of objectives emphasize close-range combat and cater to the weapon's main strength. Overall, the PPSh-41 is one of the most effective and versatile weapons in the game and is devastating up until medium range.
+
+## Nazi Zombies
+The PPSh-41 can be bought from the Weapon Lockers or from the Mystery Box. When the PPSh-41 is upgraded via the [Ubersprengen], it becomes the Dedushka].
+
+## "The Classic"
+In addition to the regular PPSh, a special variant called The Classic can be unlocked via an in-game easter egg in The Final Reich, The Darkened Shore, The Shadowed Throne, and The Frozen Dawn. The Classic PPSh-41 features the Extended Mags attachment by default, with a magazine capacity of 70 (as opposed to 52 with the regular PPSh + Extended Mags attachment equipped), as well as more reserve ammo and a higher rate of fire. 
+
+In The Final Reich, The Classic can be acquired from the Mystery Box after the player(s) has dropped jolts in four small bowls scattered around the map.
+
+*The first bowl is near the truck in the Main Square.
+*The second bowl is in the corner of sandbags near the house up the stairs on Riverside.
+*The third bowl is in the Morgue near the shelf.
+*The fourth and final bowl is in the pub behind a table next to the hole in the wall.
+
+In The Darkest Shore, The Classic can be acquired from the Mystery Box after the player(s) has dropped jolts to be picked up by the artillery Bomber] on its way to install the uberschnalle to the coastal gun, a total of 1000 jolts (four drops) are needed. Note that after the uberschnalle has been installed, the player(s) cannot call any more artillery bombers so this is a one-chance each game unless the bomber is killed before it installs uberschnalle.
+
+In The Shadowed Throne, The Classic can be acquired from the Mystery Box after the player(s) had played a three-stage minigame, drop jolts in three dressing mirrors at the back stage of the carabret will cause money flying out, interacting with the left mirror will cause lights around to shine up, interact again will start a spinning minigame in which player(s) must interact with the mirror when spinning light had reached where it started. if a round is won, the respective mirror will flash and the mirror to the right side can be interacted again, with each round, the light travels faster and is harder to catch especially when playing solo and is harressed by zombies. After all three stages are won, all three lights will flash and The Classic can be acquired from the Mystery Box.
+
+In The Frozen Dawn, The Classic can be acquired one-time per each game from a Whack-A-Mole minigame. In the bottom floor of the Morgue is a pile of skeletons where the Bloodraven stone is found, drop jolts in front of four caskets of body on the right hand side will cause their eyes to become blue and money flying out, after that skulls with red eyes will pop out from caskets in the middle which must be shot in time, occasionally skull with blue eyes will also pop out from the casket, failing to shot red-eyed skulls in time or shot the blue-eyed skull will immediately fail the round, and one of the casket body's eye will dim, after three fails player(s) must drop jolts again to start a new game. If three rounds are won, money will flying out of the casket and The Classic will spawn in front of the casket to be picked up. The Casket on the left hand side will be on fire, effectively preventing player(s) to obtain The Vintage].
+
+When "The Classic" is upgraded via the Ubersprengen, it becomes the Babushka].
+
+## Attachments
+{| border="1" cellspacing="4" cellpadding="4" ; text-align: center; class="wikitable
+! scope="col" + class="nowrap"|Attachment
+! scope="col" colspan="2" ; style="width: 250px;" |Unlock level
+|-
+|75px|link=Lens Sight]
+[Lens Sight]
+|Weapon Level 2
+|Automatically unlocked in Zombies
+|-
+|75px|link=Quickdraw Handle]
+Quickdraw]
+|Weapon Level 3
+|Zombies level 4
+|-
+|75px|link=Reflex Sight]
+[Reflex Sight]
+|Weapon Level 4
+|Zombies level 11
+|-
+|75px|link=Grip]
+[Grip]
+|Weapon Level 5
+|Zombies level 4
+|-
+|75px|link=Steady Aim (attachment)]
+Steady Aim]
+|Weapon Level 6
+|Zombies level 15
+|-
+|75px]
+Full Metal Jacket]
+|Weapon Level 7
+|Zombies level 18
+|-
+|75px|link=Advanced Rifling]
+[Advanced Rifling]
+|Weapon Level 8
+|Zombies level 32
+|-
+|75px|link=Extended Mags]
+[Extended Mags]
+|Weapon Level 9
+|Zombies level 29
+|-
+|75px|link=Rapid Fire]
+[Rapid Fire]
+|Weapon Level 10
+|Zombies level 25
+|-
+|75px|link=Silencer]
+Suppressor]
+|Weapon Level 11
+|N/A
+|}
+
+## Variants
+{| class="wikitable"
+!Name
+!Rarity
+!Perk
+!Operation
+!Notes
+|-
+|Iron Curtain
+|Epic
+|[File:Soldier Exp Bonus Items ] 10% Bonus Soldier XP
+|
+|
+|-
+|Iron Curtain II
+|Heroic
+|[File:Soldier Exp Bonus Items ] 15% Bonus Soldier XP
+|
+|
+|-
+|Thrive
+|Epic
+|[File:Soldier Exp Bonus Items ] 10% Bonus Soldier XP
+[File:Zombies Mode Perk Icon ] Precision]
+|
+|Collection reward
+|-
+|Thrive II
+|Heroic
+|[File:Soldier Exp Bonus Items ] 15% Bonus Soldier XP
+|
+|
+|-
+|The Snake
+|Epic
+|[File:Soldier Exp Bonus Items ] 10% Bonus Soldier XP
+|
+|
+|-
+|The Snake II
+|Heroic
+|[File:Soldier Exp Bonus Items ] 15% Bonus Soldier XP
+|
+|
+|-
+|Duck Soup
+|Epic
+|[File:Soldier Exp Bonus Items ] 10% Bonus Soldier XP
+|
+|
+|-
+|Duck Soup II
+|Heroic
+|[File:Soldier Exp Bonus Items ] 15% Bonus Soldier XP
+|
+|
+|}
+
+## Gallery
+PPSh-41 |The PPSh-41 in first person.
+PPSh-41 ADS |Aiming down the iron sights.
+PPSh-41 Reload |Reloading.
+PPSh-41 Inspect 1 |Inspecting the top of the PPSh-41.
+PPSh-41 Inspect 2 |Inspecting the left side.
+Babushka |The Babushka, the upgraded version of "The Classic".
+
+## Call of Duty: Black Ops Cold War
+### Infobox values
+|name = PPSh-41
+|image = [File:PPSh-41 Gunsmith ]
+|class = [Submachine Gun]
+|level = Tier 15 (Season Three] Battle Pass)
+Multiplayer: Using SMGs, get 3 kills immediately after sprinting in 15 different completed matches.
+Zombies: Using SMGs, kill 50 Special or Elite enemies while they are ensnared in your [Toxic Growth].
+|fire = Fully-Automatic
+|caliber =  (Warzone])
+|magazine = 32 rounds
+(40, 50, 55 and 71 with magazine attachments)
+|startammo = 32+160 (MP)
+|maxammo = 32+192 (MP)
+32+288 (ZM)
+|damage = 28
+|mult =
+|rof = 909 RPM
+|reload = Empty Reload: 2.2s
+|range = 
+|DDS =
+|DDE =
+|recoil = 
+|center =
+|pen = 
+|ammoBR = [Light Ammo]
+|zombiecost = 0 (starting weapon)
+950 (Mystery Box)
+|used = [Soviet Armed Forces]
+[Frank Woods]
+20px] [NATO]
+20px] [Warsaw Pact]
+20px] [Requiem]
+|HUD = 180px]
+|console = smg_spray (Black Ops Cold War)
+sm_t9spray (Warzone)
+
+The PPSh-41 returns in Call of Duty: Black Ops Cold War. It was added as part of the Season Three] update.
+
+Prior to its introduction, the PPSh-41 made a brief appearance in the intro cinematic for [Die Maschine], in the hands of Soviets entering the [Pro
+~~~
+
+Source: https://callofduty.fandom.com/wiki/PPSh-41
+
+## Image references
+
+- CoD1.png - [File page](https://callofduty.fandom.com/wiki/File:CoD1.png)
+- CoD.png - [File page](https://callofduty.fandom.com/wiki/File:CoD.png)
+- FH.png - [File page](https://callofduty.fandom.com/wiki/File:FH.png)
+- CoD2.png - [File page](https://callofduty.fandom.com/wiki/File:CoD2.png)
+- COD4.png - [File page](https://callofduty.fandom.com/wiki/File:COD4.png)
+- WaW.png - [File page](https://callofduty.fandom.com/wiki/File:WaW.png)
+- PPSh.png - [File page](https://callofduty.fandom.com/wiki/File:PPSh.png)
+- CODZ.PNG - [File page](https://callofduty.fandom.com/wiki/File:CODZ.PNG)
+- WaWDS.jpg - [File page](https://callofduty.fandom.com/wiki/File:WaWDS.jpg)
+- WaWDS.png - [File page](https://callofduty.fandom.com/wiki/File:WaWDS.png)
+- BO.png - [File page](https://callofduty.fandom.com/wiki/File:BO.png)
+- BODS.png - [File page](https://callofduty.fandom.com/wiki/File:BODS.png)
+
+## Required fields that may be absent
+
+- Full silhouette, first-person and third-person views, iron sights, reload/fire animation, recoil pattern, sound, ADS sight picture and peripheral masking are **not** conveyed by this text extract. Use the source page images or gameplay video before implementing.
+- Do not reuse this weapon image/model for a different weapon.
+
+

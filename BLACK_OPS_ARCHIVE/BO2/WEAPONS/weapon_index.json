@@ -1,0 +1,1298 @@
+[
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/AK-47.md",
+    "title": "Call of Duty: Black Ops II (2012) - AK-47",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 13864,
+    "sha256": "7e9d0c91134056ac60baa31a9edad9fa3a9c7c1088049e0dd7a5fcd5c545713d"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/AN-94.md",
+    "title": "Call of Duty: Black Ops II (2012) - AN-94",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 13875,
+    "sha256": "74f4639cae769b6c9996882a12911ef635dd3682ce158d5c39149c3cee7ff6f8"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/FAL.md",
+    "title": "Call of Duty: Black Ops II (2012) - FAL",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 13916,
+    "sha256": "fd5185e934d44acc5525874ac185f9c29dffe8e03fa7bfd160a0ef577a61f82e"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/FAL_OSW.md",
+    "title": "Call of Duty: Black Ops II (2012) - FAL OSW",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 8590,
+    "sha256": "8daf97773d1b940b2e9d25041bf23b23ffc01e0e14caddcfd990964c05e0cd18"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/Galil.md",
+    "title": "Call of Duty: Black Ops II (2012) - Galil",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 13929,
+    "sha256": "37ea5565a0aa874a4a29996be49302fad73d8485b62e1772fc5a97c775ebf805"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/M14.md",
+    "title": "Call of Duty: Black Ops II (2012) - M14",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 13919,
+    "sha256": "4be2abf7eaec5adb221a4dd828f32e9ea49f727a80762e71013f88ae5cf9aaf8"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/M16A1.md",
+    "title": "Call of Duty: Black Ops II (2012) - M16A1",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 5186,
+    "sha256": "7b8afbf5d203978b63679eea195fb8a1645dd392fbbc618a2ee3b1075f08fe6a"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/M27.md",
+    "title": "Call of Duty: Black Ops II (2012) - M27",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 7259,
+    "sha256": "3dba74dcb2dbf417acd7c5d18cb9e1ae9fc991db83a1cafadb8917df3f850f32"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/M8A1.md",
+    "title": "Call of Duty: Black Ops II (2012) - M8A1",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 12603,
+    "sha256": "fbb0ae1c6eb6d99fbf4649cb2d344f482fa058586f00fb48eb7a2787f1db0b5c"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/MTAR.md",
+    "title": "Call of Duty: Black Ops II (2012) - MTAR",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 7082,
+    "sha256": "8b26d022c80be5b3ddcab002174461bf54386746f1ce12be798cd833d33bc19e"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/SCAR-H.md",
+    "title": "Call of Duty: Black Ops II (2012) - SCAR-H",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 13795,
+    "sha256": "af65855df75fadca2815da5104ad5465770c89266401bd3ad854ad12eff78249"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/SMR.md",
+    "title": "Call of Duty: Black Ops II (2012) - SMR",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 7087,
+    "sha256": "04d2440fc53d1d6d675de844115490bc6087f4d4ababc3eb97b7fb7c95662fbb"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/STG-44.md",
+    "title": "Call of Duty: Black Ops II (2012) - STG-44",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 13874,
+    "sha256": "41efb98878eeda02906bb5786e3e43769e5ca156658dea8b3e3187c03c6e7eb2"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/SWAT-556.md",
+    "title": "Call of Duty: Black Ops II (2012) - SWAT-556",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 6640,
+    "sha256": "6faf8e2db94f146b71a5b405d9ee155449cd286c366bedb3fb9bc15dd6d09135"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Assault_Rifles/Type_25.md",
+    "title": "Call of Duty: Black Ops II (2012) - Type 25",
+    "category": "Assault_Rifles",
+    "game": "BO2",
+    "bytes": 9493,
+    "sha256": "cf7c33509fd7a99ad0d3592cb653d82cdff7655011fde5f4b0740662433cf1b5"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/ACOG_Scope.md",
+    "title": "Call of Duty: Black Ops II (2012) - ACOG Scope",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 13865,
+    "sha256": "d0a065578d36e8c06a54da310f10e2a5311db0fd3b6074c311340b60afba05be"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Adjustable_Stock.md",
+    "title": "Call of Duty: Black Ops II (2012) - Adjustable Stock",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 4541,
+    "sha256": "0df17b36a7fe923ed1bf0712ae0516c203c942982ec4fcc943dc1cbda9c12429"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Ballistics_CPU.md",
+    "title": "Call of Duty: Black Ops II (2012) - Ballistics CPU",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 5213,
+    "sha256": "7d5c65ea5b16936880eb7bf25b1aae5354051e1ad20181c57ce2ae681b080b4d"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Dual_Band_Scope.md",
+    "title": "Call of Duty: Black Ops II (2012) - Dual Band Scope",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 4231,
+    "sha256": "0d146fcf6a4acc638eec435dcd8ef48c23ac83f8a109b1eb2673b7a5e47ef5f2"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Dual_Wield.md",
+    "title": "Call of Duty: Black Ops II (2012) - Dual Wield",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 13852,
+    "sha256": "6e074cde6b0b39a70203f3f4e0b00da143eb4e1d53cff3a618715de7af75788a"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Extended_Mags.md",
+    "title": "Call of Duty: Black Ops II (2012) - Extended Mags",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 13903,
+    "sha256": "c5abb034331eab7244666135299842d3f8ea3393b8e8dc5cf1c85bb59402a3ec"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/FMJ.md",
+    "title": "Call of Duty: Black Ops II (2012) - FMJ",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 7352,
+    "sha256": "65efe123dd28d620823aff8939279d21f53442867424d0d8fa514b3b0586ba5c"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Fast_Mag.md",
+    "title": "Call of Duty: Black Ops II (2012) - Fast Mag",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 13258,
+    "sha256": "5c732ef12d1f9e6e26d08aa88127c847682b901686853ffe19e7aa818645106f"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/GP-25.md",
+    "title": "Call of Duty: Black Ops II (2012) - GP-25",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 6709,
+    "sha256": "4657ef977f128ab0c0ed2a7ba894c109ddf8aad8588e2efe4703ca1c299d35fd"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Grenade_Launcher.md",
+    "title": "Call of Duty: Black Ops II (2012) - Grenade Launcher",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 13530,
+    "sha256": "f211bbc3d2e7277cb1d0805adeb029239d74c03989ee34eb3eec5ae622ef02cd"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Grip.md",
+    "title": "Call of Duty: Black Ops II (2012) - Grip",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 13833,
+    "sha256": "8e1e84bcbb6af8b251e77910568a9c6e448b9dfa36589181d8016bf754604c45"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Holographic_Sight.md",
+    "title": "Call of Duty: Black Ops II (2012) - Holographic Sight",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 7723,
+    "sha256": "006a80dc83b8ce09fece9df0e14cbb43d396e31a083f3df6bd45624eaa06e8eb"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Hybrid_Optic.md",
+    "title": "Call of Duty: Black Ops II (2012) - Hybrid Optic",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 4455,
+    "sha256": "a9c86bef3dc3cef2565b9f72518c52d4d923e3cd2a7db6cc6c565ce28fd3fdbc"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Iron_Sight.md",
+    "title": "Call of Duty: Black Ops II (2012) - Iron Sight",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 10844,
+    "sha256": "5a151efd5440dd82bad61abb5e605a1715c4fe2c3de6aed869e76bd1c00c5a38"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Laser_Sight.md",
+    "title": "Call of Duty: Black Ops II (2012) - Laser Sight",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 13720,
+    "sha256": "eda2d19fced595f5de85bfbe435181f46012fec70fb3afc3a04fcca20dcc9027"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Long_Barrel.md",
+    "title": "Call of Duty: Black Ops II (2012) - Long Barrel",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 11065,
+    "sha256": "1130fce4ea5acd480437b6866ea56b2a823d6ce47f341f99a6c44d21782e6b4a"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/M203.md",
+    "title": "Call of Duty: Black Ops II (2012) - M203",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 9363,
+    "sha256": "553dd45e2b2eadd6908ea026e884ea2635c51ee9b3a551715d13503e197946bb"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/M320.md",
+    "title": "Call of Duty: Black Ops II (2012) - M320",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 4359,
+    "sha256": "853bcb7d76fd54c2becc2289b229e07084ca98dd3ea4663f1a715da3234a19f3"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Millimeter_Scanner.md",
+    "title": "Call of Duty: Black Ops II (2012) - Millimeter Scanner",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 3855,
+    "sha256": "00317baeb09e2bb54489cd986f2186417fb665cd4a3a265ae71ae682a796ae07"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Quickdraw_Handle.md",
+    "title": "Call of Duty: Black Ops II (2012) - Quickdraw Handle",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 7701,
+    "sha256": "72186dbd3e55aed199a62bfcffedaca5f0ae0c009cc9f70d8fe8c9001c942346"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Rapid_Fire.md",
+    "title": "Call of Duty: Black Ops II (2012) - Rapid Fire",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 13710,
+    "sha256": "f72bdbdbaec1016672adda7cbabb37a84dc888bfeb48c5cf92f6b524d4b1e5b5"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Reflex_Sight.md",
+    "title": "Call of Duty: Black Ops II (2012) - Reflex Sight",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 5658,
+    "sha256": "651f437191507a57dc37e02e31b35658864a57d3dcffd1efe373d7cd9220e1ac"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Select_Fire.md",
+    "title": "Call of Duty: Black Ops II (2012) - Select Fire",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 7636,
+    "sha256": "bdbcb73159e5bedfd13c7fec335969bd78a8cd97817c580fdfe460d211f3335d"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Silencer.md",
+    "title": "Call of Duty: Black Ops II (2012) - Silencer",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 13870,
+    "sha256": "c7dc7c4c97242f546c20f136b5cbebf452ac2df505726adc2ce6d4796ce7e9ec"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Tactical_Knife.md",
+    "title": "Call of Duty: Black Ops II (2012) - Tactical Knife",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 7264,
+    "sha256": "704b3314ee7b0f9d8a8cbba7600f3761d19f7d40a847f8c58e31e9b8d4c7e325"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Target_Finder.md",
+    "title": "Call of Duty: Black Ops II (2012) - Target Finder",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 3599,
+    "sha256": "22820eb76410a83fef757d9adca53e87fc0589a5efd215eb913ad0372bd5437a"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Tri_Bolt.md",
+    "title": "Call of Duty: Black Ops II (2012) - Tri Bolt",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 4048,
+    "sha256": "423abb3b898bb4d60808ddb95f2590cf0b03952504a92f6fee27803bc189b55a"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Attachments/Variable_Zoom.md",
+    "title": "Call of Duty: Black Ops II (2012) - Variable Zoom",
+    "category": "Attachments",
+    "game": "BO2",
+    "bytes": 6755,
+    "sha256": "32e92b1517ef7bd0b83ec0de291ba33f7352378b578c1473c3a5eb7dc7bb3882"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Cut_Weapons/Commando_(weapon).md",
+    "title": "Call of Duty: Black Ops II (2012) - Commando (weapon)",
+    "category": "Cut_Weapons",
+    "game": "BO2",
+    "bytes": 5801,
+    "sha256": "6882c620e95b68b00dab81ebc8af4510622a52a9b278beeb8a2397bf6c2384f2"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Cut_Weapons/DTSRS.md",
+    "title": "Call of Duty: Black Ops II (2012) - DTSRS",
+    "category": "Cut_Weapons",
+    "game": "BO2",
+    "bytes": 1399,
+    "sha256": "9c3b63738690e6c1a1d4ba58575b38455459965a1ea0c798f6c942ec70919264"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Cut_Weapons/M4A1.md",
+    "title": "Call of Duty: Black Ops II (2012) - M4A1",
+    "category": "Cut_Weapons",
+    "game": "BO2",
+    "bytes": 13866,
+    "sha256": "dce8c0649185e03dbe77b137132081a51cec180d7f7ca05eebfecd1533f7428e"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Cut_Weapons/NS2000.md",
+    "title": "Call of Duty: Black Ops II (2012) - NS2000",
+    "category": "Cut_Weapons",
+    "game": "BO2",
+    "bytes": 1536,
+    "sha256": "b859d9e069ccf8a79eb1529c0bb39f6a7110ae27f7eeb02a903f42151e9ea20c"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Cut_Weapons/RX4_Storm.md",
+    "title": "Call of Duty: Black Ops II (2012) - RX4 Storm",
+    "category": "Cut_Weapons",
+    "game": "BO2",
+    "bytes": 1368,
+    "sha256": "e941ffff87d4277cd5bb1dd4d52dff2770d8128e47e3c6bbd77362a021a059dd"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Cut_Weapons/Strela-3.md",
+    "title": "Call of Duty: Black Ops II (2012) - Strela-3",
+    "category": "Cut_Weapons",
+    "game": "BO2",
+    "bytes": 3968,
+    "sha256": "faeff90ab598cf18559df68fb382d9c7c1bcc4488e893407aebad8cb924af4fa"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Cut_Weapons/TAR-21.md",
+    "title": "Call of Duty: Black Ops II (2012) - TAR-21",
+    "category": "Cut_Weapons",
+    "game": "BO2",
+    "bytes": 13810,
+    "sha256": "dd9e87e5fe0fa7b218318d16373d9786e9a61a5b6271528f089973638c335159"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Cut_Weapons/Type_95.md",
+    "title": "Call of Duty: Black Ops II (2012) - Type 95",
+    "category": "Cut_Weapons",
+    "game": "BO2",
+    "bytes": 9617,
+    "sha256": "275a73abbc35a4b48c2b35b60eba90309bb18c486dd8f53c56908c18eb8f0a37"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Cut_Weapons/XM25.md",
+    "title": "Call of Duty: Black Ops II (2012) - XM25",
+    "category": "Cut_Weapons",
+    "game": "BO2",
+    "bytes": 2292,
+    "sha256": "c5d5e1038a788a02fdfd136734a3bc84acbaba2a0ded6b6501e4e9c9fa69c164"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Handguns/B23R.md",
+    "title": "Call of Duty: Black Ops II (2012) - B23R",
+    "category": "Handguns",
+    "game": "BO2",
+    "bytes": 7728,
+    "sha256": "13b52fdad587605dce496ec41596e32b1375d75876c0a443967709d90c652135"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Handguns/Browning_HP.md",
+    "title": "Call of Duty: Black Ops II (2012) - Browning HP",
+    "category": "Handguns",
+    "game": "BO2",
+    "bytes": 2398,
+    "sha256": "2eb9a2fd963a4e7af73ce729cfdda1df3397be48c7f095c8e1e59a75ebbf67bf"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Handguns/Executioner.md",
+    "title": "Call of Duty: Black Ops II (2012) - Executioner",
+    "category": "Handguns",
+    "game": "BO2",
+    "bytes": 10106,
+    "sha256": "a99e8cd93654310a67b4287be001696e74f0b40d1366844f5ef9ea0833341843"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Handguns/Five-seven.md",
+    "title": "Call of Duty: Black Ops II (2012) - Five-seven",
+    "category": "Handguns",
+    "game": "BO2",
+    "bytes": 9579,
+    "sha256": "30a2be920f4c7cc34626e77f48e13857e2c3b571b24834bdb4cd6191990892ab"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Handguns/KAP-40.md",
+    "title": "Call of Duty: Black Ops II (2012) - KAP-40",
+    "category": "Handguns",
+    "game": "BO2",
+    "bytes": 8868,
+    "sha256": "5aeb2bf111f301dd4d0bdf73ee825bcc76da4dbe8feeb2bc3f7466b381ee4703"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Handguns/M1911Black_Ops.md",
+    "title": "Call of Duty: Black Ops II (2012) - M1911/Black Ops",
+    "category": "Handguns",
+    "game": "BO2",
+    "bytes": 13909,
+    "sha256": "13ca02f4d3860641d4f0fdaf066197a95bb997234aabfc435e79c52ae6df2a8a"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Handguns/Makarov_(weapon).md",
+    "title": "Call of Duty: Black Ops II (2012) - Makarov (weapon)",
+    "category": "Handguns",
+    "game": "BO2",
+    "bytes": 13897,
+    "sha256": "23e0daab67acba600f4386c0e83879b8984b4d95e6eda5073c014ee5386848a4"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Handguns/Python.md",
+    "title": "Call of Duty: Black Ops II (2012) - Python",
+    "category": "Handguns",
+    "game": "BO2",
+    "bytes": 6562,
+    "sha256": "c88927dd6976c0581715c24133773446007fb1df6cba2e894b842b2c91782e90"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Handguns/Tac-45.md",
+    "title": "Call of Duty: Black Ops II (2012) - Tac-45",
+    "category": "Handguns",
+    "game": "BO2",
+    "bytes": 4963,
+    "sha256": "6dcab2dd0f069161c443fcc1032ac0876dc3673dff06e05861c2b9817a8b3273"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Launchers/FHJ-18_AA.md",
+    "title": "Call of Duty: Black Ops II (2012) - FHJ-18 AA",
+    "category": "Launchers",
+    "game": "BO2",
+    "bytes": 8902,
+    "sha256": "d6cddf29044c08cc22ccf22577fd129aca183784a344660be6c26b1ca18dcb77"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Launchers/FIM-92_Stinger.md",
+    "title": "Call of Duty: Black Ops II (2012) - FIM-92 Stinger",
+    "category": "Launchers",
+    "game": "BO2",
+    "bytes": 10558,
+    "sha256": "32f16c6a385ee56ce14f88653e891798db59ddf4580c7ee28147a05606724e23"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Launchers/RPG-7.md",
+    "title": "Call of Duty: Black Ops II (2012) - RPG-7",
+    "category": "Launchers",
+    "game": "BO2",
+    "bytes": 11250,
+    "sha256": "d558e1a28f485e78664ac265ab6ad536d93e954cc60ba950f99892dd2266dbbb"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Launchers/RPG.md",
+    "title": "Call of Duty: Black Ops II (2012) - RPG",
+    "category": "Launchers",
+    "game": "BO2",
+    "bytes": 8159,
+    "sha256": "373b13c81b065c918fb54367d853cb89ee96ccf11e3adb2b826fd6b7b8d320ca"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Launchers/SMAW.md",
+    "title": "Call of Duty: Black Ops II (2012) - SMAW",
+    "category": "Launchers",
+    "game": "BO2",
+    "bytes": 7298,
+    "sha256": "61b3af12ba129b2f5cca1aba9c936ebfd9d2f05037a2a505cda9b5ebc7d046f0"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Light_Machine_Guns/HAMR.md",
+    "title": "Call of Duty: Black Ops II (2012) - HAMR",
+    "category": "Light_Machine_Guns",
+    "game": "BO2",
+    "bytes": 13191,
+    "sha256": "90bde2ed486c3fa39577c7ead2a473a5cb77d9d0ca276307a01738f2d1d99618"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Light_Machine_Guns/LSAT.md",
+    "title": "Call of Duty: Black Ops II (2012) - LSAT",
+    "category": "Light_Machine_Guns",
+    "game": "BO2",
+    "bytes": 11991,
+    "sha256": "cec3f72362621b9c1d8c3dc68f2750f658fa68b05236950fd44212a7ce50ec22"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Light_Machine_Guns/M60.md",
+    "title": "Call of Duty: Black Ops II (2012) - M60",
+    "category": "Light_Machine_Guns",
+    "game": "BO2",
+    "bytes": 8727,
+    "sha256": "dce9924bb42583b4ca1a813d734fcc2e3a736cac98aba0006266824148eedd52"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Light_Machine_Guns/Mk_48.md",
+    "title": "Call of Duty: Black Ops II (2012) - Mk 48",
+    "category": "Light_Machine_Guns",
+    "game": "BO2",
+    "bytes": 4159,
+    "sha256": "c6dfe00a7084787fe71f7e8f13d984ec988112de16c1b9a9a7fab675d3c0a6e4"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Light_Machine_Guns/QBB_LSW.md",
+    "title": "Call of Duty: Black Ops II (2012) - QBB LSW",
+    "category": "Light_Machine_Guns",
+    "game": "BO2",
+    "bytes": 11584,
+    "sha256": "73ed3123ee154ac355d35d6d84f4977e2f354ca7f48b5b506d566be204263972"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Light_Machine_Guns/RPD.md",
+    "title": "Call of Duty: Black Ops II (2012) - RPD",
+    "category": "Light_Machine_Guns",
+    "game": "BO2",
+    "bytes": 13845,
+    "sha256": "389fca88ed0276daaf75a6d51f47e6c02f2baef838114c36174476dbc43a715f"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Mounted_Weapons/Anti-Aircraft_gun.md",
+    "title": "Call of Duty: Black Ops II (2012) - Anti-Aircraft gun",
+    "category": "Mounted_Weapons",
+    "game": "BO2",
+    "bytes": 5698,
+    "sha256": "4c44fcfa5bbde9666917e7179e60d04a92104054085c08a8b7b5652868293de5"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Mounted_Weapons/Browning_M2.md",
+    "title": "Call of Duty: Black Ops II (2012) - Browning M2",
+    "category": "Mounted_Weapons",
+    "game": "BO2",
+    "bytes": 5763,
+    "sha256": "eb07236007306e91a108fdd31854acfe4941a48461bc690bc987fab16a1bb951"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Mounted_Weapons/DShK.md",
+    "title": "Call of Duty: Black Ops II (2012) - DShK",
+    "category": "Mounted_Weapons",
+    "game": "BO2",
+    "bytes": 4325,
+    "sha256": "401cb3256f5deca3e2927e7abe717cd3e0e39f5ad47779aef681b394fed8f05e"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Mounted_Weapons/Minigun.md",
+    "title": "Call of Duty: Black Ops II (2012) - Minigun",
+    "category": "Mounted_Weapons",
+    "game": "BO2",
+    "bytes": 13937,
+    "sha256": "66ffc0c8429d5e9f0c4f99010fdcc066789fe308cec4204c7551ea74c53655e3"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Mounted_Weapons/NSV.md",
+    "title": "Call of Duty: Black Ops II (2012) - NSV",
+    "category": "Mounted_Weapons",
+    "game": "BO2",
+    "bytes": 1730,
+    "sha256": "abd7d8f1617a04ef09b35beb8afedc54802520c41d5d087429ffb300f47fe29d"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Mounted_Weapons/Phalanx_CIWS.md",
+    "title": "Call of Duty: Black Ops II (2012) - Phalanx CIWS",
+    "category": "Mounted_Weapons",
+    "game": "BO2",
+    "bytes": 2060,
+    "sha256": "201ee822d693cb667612046ad6fb4b9307526eed95690d404ae5f637f83a0f98"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Mounted_Weapons/SAM.md",
+    "title": "Call of Duty: Black Ops II (2012) - SAM",
+    "category": "Mounted_Weapons",
+    "game": "BO2",
+    "bytes": 3911,
+    "sha256": "82c86e6b6059f9dde24d7eb26fffe6c37f7f2075e96d4670da032b9817b29f0b"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Mounted_Weapons/ZPU-4.md",
+    "title": "Call of Duty: Black Ops II (2012) - ZPU-4",
+    "category": "Mounted_Weapons",
+    "game": "BO2",
+    "bytes": 2891,
+    "sha256": "6b768c0cad146e51fabd31bbf79949be12d433c803d586b42124a2836cf1f81c"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Shotguns/KSG.md",
+    "title": "Call of Duty: Black Ops II (2012) - KSG",
+    "category": "Shotguns",
+    "game": "BO2",
+    "bytes": 7315,
+    "sha256": "cac63ea53bc75c6888f68449cf2fd61484143227300374da3d4876f910e45d7f"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Shotguns/M1216.md",
+    "title": "Call of Duty: Black Ops II (2012) - M1216",
+    "category": "Shotguns",
+    "game": "BO2",
+    "bytes": 11040,
+    "sha256": "82afa69f526602789a94461941bf2d5a8657f9a4f43bb510dd378f487abcda32"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Shotguns/Olympia.md",
+    "title": "Call of Duty: Black Ops II (2012) - Olympia",
+    "category": "Shotguns",
+    "game": "BO2",
+    "bytes": 10848,
+    "sha256": "108a2a7347c7cd0e7729da09cb10bb06ebd887f252987b3c137f27dc653b61ef"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Shotguns/Remington_870_MCS.md",
+    "title": "Call of Duty: Black Ops II (2012) - Remington 870 MCS",
+    "category": "Shotguns",
+    "game": "BO2",
+    "bytes": 13678,
+    "sha256": "1611d928fc7314aff0dc1a20527f30131c84edb2b534f253dd752d54d549fbe7"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Shotguns/S12.md",
+    "title": "Call of Duty: Black Ops II (2012) - S12",
+    "category": "Shotguns",
+    "game": "BO2",
+    "bytes": 9026,
+    "sha256": "ed2737a195cbd4de048b5e89eef96a9d4d7b006003ed29a9a294d76c6f4ec7bb"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Shotguns/SPAS-12.md",
+    "title": "Call of Duty: Black Ops II (2012) - SPAS-12",
+    "category": "Shotguns",
+    "game": "BO2",
+    "bytes": 13905,
+    "sha256": "1cef17f3263109d0377de4654e4e5376d6d05d6d29d6c11a48c3a6a88b7b9a0f"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/AK-47.md",
+    "title": "Call of Duty: Black Ops II (2012) - AK-47",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13878,
+    "sha256": "cf7f319ce59870ef8fdb6d02ab318096e87e69fffcf388cbcf28598e61058350"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/AK-74u.md",
+    "title": "Call of Duty: Black Ops II (2012) - AK-74u",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13891,
+    "sha256": "5ae671d1dde7e02c61c4610825a10da241c21bb759e04a4c1bf137ed8d123c27"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Anti-Aircraft_gun.md",
+    "title": "Call of Duty: Black Ops II (2012) - Anti-Aircraft gun",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 5710,
+    "sha256": "d458dedb9b9729f33b55501733feeaf9652375b5cfe41d66bdffb21068ae0e99"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Barrett_.50cal.md",
+    "title": "Call of Duty: Black Ops II (2012) - Barrett .50cal",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13976,
+    "sha256": "340358e4c75500d364d240de2402388e3d0fcf5d944c6e80c9d1adb34e881cf7"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Bayonet.md",
+    "title": "Call of Duty: Black Ops II (2012) - Bayonet",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 8811,
+    "sha256": "070cd60845e9f2e0cd3a92a03eab4c04d6bfb126bc91e97c1133d596d5259457"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Browning_HP.md",
+    "title": "Call of Duty: Black Ops II (2012) - Browning HP",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 2424,
+    "sha256": "d7040bc895e2243d51e9de1e3ec97de7c1ba1fed4fe31d505d94c6cbd80af507"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Combatant_Suppression_Knuckles.md",
+    "title": "Call of Duty: Black Ops II (2012) - Combatant Suppression Knuckles",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 2820,
+    "sha256": "7990b66b3be6bb3e98602b995817cdf10ef3e1f31592bccdb9f209f85d6a5b73"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Default_Weapon.md",
+    "title": "Call of Duty: Black Ops II (2012) - Default Weapon",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 8192,
+    "sha256": "5122e04168db9ecb848ab6d904c15f26bba6253942e46d5c305d766d78ef2715"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Dragunov.md",
+    "title": "Call of Duty: Black Ops II (2012) - Dragunov",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13904,
+    "sha256": "975d440532bec155d62136981d0e5e03d539d29708bec60e67b99d9ffd6f4335"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/FAL.md",
+    "title": "Call of Duty: Black Ops II (2012) - FAL",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13930,
+    "sha256": "660c1349ddeee723c69741f1a6f52a88cca827ba96baee8ed4a88054ad8375a2"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/FIM-92_Stinger.md",
+    "title": "Call of Duty: Black Ops II (2012) - FIM-92 Stinger",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 10582,
+    "sha256": "408ec5710b158b3503f09c623c33ae5aadd6ba96f538e80f5611301e274a285e"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Flare_Pistol.md",
+    "title": "Call of Duty: Black Ops II (2012) - Flare Pistol",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 4018,
+    "sha256": "5400677e6c9ef26d61dffd4707d428049198249a9a6774419fd91100f1b4f0f5"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Galil.md",
+    "title": "Call of Duty: Black Ops II (2012) - Galil",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13943,
+    "sha256": "cee7766a4b8a5281bafc5119fdab6daf3dcbd54781e0a59f4e5cdf9dfb9ba477"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Garrote_Wire.md",
+    "title": "Call of Duty: Black Ops II (2012) - Garrote Wire",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 2117,
+    "sha256": "fdd103acd7e3ccdb720d49fcfdeb7f1c3f6be47fc3aff8c58d744b97dfd6ed36"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Karambit_Knife.md",
+    "title": "Call of Duty: Black Ops II (2012) - Karambit Knife",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 6182,
+    "sha256": "85d9493a4b0ce7b900c41cf1f2f32a97854789faa134fd23fa81f77a7608749d"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/L85.md",
+    "title": "Call of Duty: Black Ops II (2012) - L85",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 6921,
+    "sha256": "2476fece89295107f2d8204d7ba894113830ed63fab71a31887b06881d5a05aa"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/M16A1.md",
+    "title": "Call of Duty: Black Ops II (2012) - M16A1",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 5200,
+    "sha256": "106f8a699d26c91f86be4cbd66dd49e1eed77acd6ce10e4265bcba0c19ca4089"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/M16A4.md",
+    "title": "Call of Duty: Black Ops II (2012) - M16A4",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 6005,
+    "sha256": "ec304f0514d9cf15943a36cd0ae81bcf6fab3983d3349f8b099df35e0b4c28fb"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/M1911Black_Ops.md",
+    "title": "Call of Duty: Black Ops II (2012) - M1911/Black Ops",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13935,
+    "sha256": "a5e387de80057d4afd6a2da3dcf6044ec272702e678696ccf66831fc8169451a"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/M60.md",
+    "title": "Call of Duty: Black Ops II (2012) - M60",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 8733,
+    "sha256": "8b6ee2c375ec665bf644e51040d3876d2909e7e2e91761e90d5912d5f9a17221"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/MM1_Grenade_Launcher.md",
+    "title": "Call of Duty: Black Ops II (2012) - MM1 Grenade Launcher",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 3057,
+    "sha256": "dd8e4724087077ed200b176a3e8230a8cd140d4a85886266264ad86cf205cc1f"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/MP5.md",
+    "title": "Call of Duty: Black Ops II (2012) - MP5",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13862,
+    "sha256": "9731c7c5b2f97c68b8df939ff774f705c88be1e2a8c104da97f8a6766094404b"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Machete.md",
+    "title": "Call of Duty: Black Ops II (2012) - Machete",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 7219,
+    "sha256": "16443683732442386f5b10eb0b15764b2f7be4ecc27a4cc02b95a7ff65168efe"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Makarov_(weapon).md",
+    "title": "Call of Duty: Black Ops II (2012) - Makarov (weapon)",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13923,
+    "sha256": "705cebf193529ad4fca919fe43899400f6d2725aa603abda5584aee2caa8aaa3"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Manual_Crossbow.md",
+    "title": "Call of Duty: Black Ops II (2012) - Manual Crossbow",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 2204,
+    "sha256": "71f0be482fca029a59476ba1c6416ec3f8bfbb16d8e1e8bc444d57eb98c9a442"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Menendez's_Locket.md",
+    "title": "Call of Duty: Black Ops II (2012) - Menendez's Locket",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 3028,
+    "sha256": "1426954020ca9b089677533db3c1bb65f533a1aeb699f3a861305583309a224c"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Minigun.md",
+    "title": "Call of Duty: Black Ops II (2012) - Minigun",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13949,
+    "sha256": "2f2dbee6690b84cdaa90bccb62d8be0fcd1cc9294268ad33d7782efcef8245f5"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Mortar.md",
+    "title": "Call of Duty: Black Ops II (2012) - Mortar",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 3373,
+    "sha256": "8d0da7ba6f20cbd1416a02ad036d921aaaaa243f17bb896241a96e92026ed276"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Olympia.md",
+    "title": "Call of Duty: Black Ops II (2012) - Olympia",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 10874,
+    "sha256": "c2827fe79ea2bf72c213e64a223ea64df62f3857b98d0986f31ca9e34e4f444f"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Pulwar_Sword.md",
+    "title": "Call of Duty: Black Ops II (2012) - Pulwar Sword",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 2451,
+    "sha256": "036f4617a85ac94473f7cf21a989d6ee51b0d92833d88902aad8e69702b1b79c"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/RPD.md",
+    "title": "Call of Duty: Black Ops II (2012) - RPD",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13851,
+    "sha256": "cf321f3fe46fc7bf39a870ad531faf89162f9ca50bc9de98277a2fbcaffb9659"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/RPG-7.md",
+    "title": "Call of Duty: Black Ops II (2012) - RPG-7",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 11274,
+    "sha256": "96760acdc535749dc770a5976bcad515ae71b0cf7cde16d38b84769193f2a692"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/SOG_Knife.md",
+    "title": "Call of Duty: Black Ops II (2012) - SOG Knife",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 2507,
+    "sha256": "5345a2e3dfc02474957a98f26c82da86e021993e3f857c2b06c911e4cb92f739"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Spring_Knife.md",
+    "title": "Call of Duty: Black Ops II (2012) - Spring Knife",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 1636,
+    "sha256": "d877e54b7faae43e4f786fefdc31a239a486855dbaa82477a0f8e68e581fc852"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Storm_PSR.md",
+    "title": "Call of Duty: Black Ops II (2012) - Storm PSR",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 4045,
+    "sha256": "73d055aa9cc73232e5036c3570cf0a09620ab3e1e26ced772900772cea4f1e88"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Titus-6.md",
+    "title": "Call of Duty: Black Ops II (2012) - Titus-6",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 2830,
+    "sha256": "f6864f0a08642cc80861e3326a3115989f7e8438d7fbcde4d057cccf70089477"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/USP_.45.md",
+    "title": "Call of Duty: Black Ops II (2012) - USP .45",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 12381,
+    "sha256": "a7766416ef7a135ad28fa7bad1260fc495f1a3ce0624caa283be7ed2816095e2"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Uzi.md",
+    "title": "Call of Duty: Black Ops II (2012) - Uzi",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 13832,
+    "sha256": "3f37582ef127192a9e2203559e8ba98221569ceb183db22bf7c2183333049f72"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Valkyrie_Rockets.md",
+    "title": "Call of Duty: Black Ops II (2012) - Valkyrie Rockets",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 5182,
+    "sha256": "97ddf0ea35fdbd8ebea2503a4370bae92b3a6ddb4ff88e193cc9f10ba29b3c12"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Single_Player_Weapons/Willy_Pete.md",
+    "title": "Call of Duty: Black Ops II (2012) - Willy Pete",
+    "category": "Single_Player_Weapons",
+    "game": "BO2",
+    "bytes": 2948,
+    "sha256": "e1bd45f52770bd1e2eca44e4986957fd6c7c00e1ed6685092533ebc493e85dce"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Sniper_Rifles/Ballista.md",
+    "title": "Call of Duty: Black Ops II (2012) - Ballista",
+    "category": "Sniper_Rifles",
+    "game": "BO2",
+    "bytes": 6997,
+    "sha256": "af169b048e0cbd5a25059e76f192eee9787a9dc26f23fa1ebde3617294102139"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Sniper_Rifles/Barrett_.50cal.md",
+    "title": "Call of Duty: Black Ops II (2012) - Barrett .50cal",
+    "category": "Sniper_Rifles",
+    "game": "BO2",
+    "bytes": 13960,
+    "sha256": "550cf6b8064edbcd2e61e617f94c69863dd7f3d98ff202da6e7a82516476cefc"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Sniper_Rifles/DSR_50.md",
+    "title": "Call of Duty: Black Ops II (2012) - DSR 50",
+    "category": "Sniper_Rifles",
+    "game": "BO2",
+    "bytes": 8645,
+    "sha256": "d27954450d7d32f75bbff1acd83fec1e9ee17fb24928dd3d833c3de00db07dc8"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Sniper_Rifles/Dragunov.md",
+    "title": "Call of Duty: Black Ops II (2012) - Dragunov",
+    "category": "Sniper_Rifles",
+    "game": "BO2",
+    "bytes": 13888,
+    "sha256": "63d3bc39c6b221832030217f29895d3b32a5c0113465315fa1df53ccdac5553d"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Sniper_Rifles/SVU.md",
+    "title": "Call of Duty: Black Ops II (2012) - SVU",
+    "category": "Sniper_Rifles",
+    "game": "BO2",
+    "bytes": 13555,
+    "sha256": "b1d74dfb3a5a07c9cc7a33dae3dadd89621cb9c82e12f59316929122b3705658"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Sniper_Rifles/XPR-50.md",
+    "title": "Call of Duty: Black Ops II (2012) - XPR-50",
+    "category": "Sniper_Rifles",
+    "game": "BO2",
+    "bytes": 10999,
+    "sha256": "65db665213171d73bbd41543f728617f3b1e8dd825dd82a06be8eae1507794bb"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Assault_Shield.md",
+    "title": "Call of Duty: Black Ops II (2012) - Assault Shield",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 11697,
+    "sha256": "8cc3697ce3e62ee62d98b1b20c5b3845a9623fdfb978166678bd9321e2353945"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Ballistic_Knife.md",
+    "title": "Call of Duty: Black Ops II (2012) - Ballistic Knife",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 13942,
+    "sha256": "90d912db13f6d63eac2367984917d68abb47d4e15c92668b249c7c6f252b469d"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Combat_Knife.md",
+    "title": "Call of Duty: Black Ops II (2012) - Combat Knife",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 13860,
+    "sha256": "3ec0f6e6f8de79549e57436839ff12397b920fca819dbe45cecf5ceb95641b7d"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Crossbow.md",
+    "title": "Call of Duty: Black Ops II (2012) - Crossbow",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 13923,
+    "sha256": "f3ccbbad6d79f7c69a5f90870502d6a830c55556f85d4847f5f1742784d83560"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Death_Machine_(Weapon).md",
+    "title": "Call of Duty: Black Ops II (2012) - Death Machine (Weapon)",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 13988,
+    "sha256": "9b9f5fb772901fbfe6bc00648056f9bf4b0b352fffbc8500468f99d3101dadba"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/MM1_Grenade_Launcher.md",
+    "title": "Call of Duty: Black Ops II (2012) - MM1 Grenade Launcher",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 3031,
+    "sha256": "6f60aea70fd3f952d9eeebf7fd617372a3991459522e86233ab3611216177642"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Manual_Crossbow.md",
+    "title": "Call of Duty: Black Ops II (2012) - Manual Crossbow",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 2178,
+    "sha256": "2d872df8246678d83feeca53450a509ed889691d7c67842f3405860757cc8ccb"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Minigun.md",
+    "title": "Call of Duty: Black Ops II (2012) - Minigun",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 13923,
+    "sha256": "78c97775a4821bd8894fc055a5b71ef140bc00d638111db2da64a36276139a30"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Spring_Knife.md",
+    "title": "Call of Duty: Black Ops II (2012) - Spring Knife",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 1610,
+    "sha256": "e312d66657e78d9ea7a41c836b560a5774e28a50f6ed6870771e61b45a54e0ca"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Storm_PSR.md",
+    "title": "Call of Duty: Black Ops II (2012) - Storm PSR",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 4019,
+    "sha256": "4b36ef772442bfedca1599a2080db9a53de0f15664219d31cb4b791f1cfebe4a"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Titus-6.md",
+    "title": "Call of Duty: Black Ops II (2012) - Titus-6",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 2804,
+    "sha256": "4bcc46278b1b6d8a3a5d3dcc0e4643c9a50bee63e70289e914d56d6f6ab3eb80"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/Valkyrie_Rockets.md",
+    "title": "Call of Duty: Black Ops II (2012) - Valkyrie Rockets",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 5156,
+    "sha256": "1d78dc5e1c6d57b2944626d7c51907948b5c599c35828bcc4b394da8e477351b"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Specials/War_Machine.md",
+    "title": "Call of Duty: Black Ops II (2012) - War Machine",
+    "category": "Specials",
+    "game": "BO2",
+    "bytes": 13877,
+    "sha256": "c6459c029c39ddb21e034363ab7d6467598515fb389925c54a619c53eb95ba8a"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/AK-74u.md",
+    "title": "Call of Duty: Black Ops II (2012) - AK-74u",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 13879,
+    "sha256": "8d541dc289543eb3d7eab7aca58b6ef5911658aea186ce56d368a7b15c5ae01b"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/Chicom_CQB.md",
+    "title": "Call of Duty: Black Ops II (2012) - Chicom CQB",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 9849,
+    "sha256": "884bc752878591ab474517735fe1b72c792d786bd2e0a4dc73ae9ae880ac7767"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/MP40.md",
+    "title": "Call of Duty: Black Ops II (2012) - MP40",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 13855,
+    "sha256": "d60095c63323f5dd0bc876f00a4412299e4025c1cd921d827ed0c382bcc0cdd5"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/MP5.md",
+    "title": "Call of Duty: Black Ops II (2012) - MP5",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 13850,
+    "sha256": "525f65eece45df9365a36e572a4662a1f072f364bc52be82d7a1bbbb9f4cfeac"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/MP7.md",
+    "title": "Call of Duty: Black Ops II (2012) - MP7",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 13880,
+    "sha256": "9f0b15021c5646558b43f2822e96dbcb38d65537f31922667b509a506991da0c"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/MSMC.md",
+    "title": "Call of Duty: Black Ops II (2012) - MSMC",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 9604,
+    "sha256": "31f211355af5d5d5a3b4824ca1a7f4caa8a9bbc55fa0293883310b0335a9ab2a"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/PDW-57.md",
+    "title": "Call of Duty: Black Ops II (2012) - PDW-57",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 10537,
+    "sha256": "bf2c2441d2f338376783fcd7e07114bebffa746e734f9c3dbfbc8e18f9ed80b8"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/Peacekeeper.md",
+    "title": "Call of Duty: Black Ops II (2012) - Peacekeeper",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 7760,
+    "sha256": "c15ec508c26612d49855e627b998fff3abbb63e8346da968ea923ba173605496"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/Skorpion_EVO.md",
+    "title": "Call of Duty: Black Ops II (2012) - Skorpion EVO",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 13444,
+    "sha256": "a7c197f56b0e228cdeb10ad28a0c2ed1b476c5252f7b087f4b5ddc8627591a76"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/Uzi.md",
+    "title": "Call of Duty: Black Ops II (2012) - Uzi",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 13820,
+    "sha256": "754ad93a3e66855e557cb4bf8ed51a3281265ebac0456a9bcc8c80138aadc9aa"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Submachine_Guns/Vector.md",
+    "title": "Call of Duty: Black Ops II (2012) - Vector",
+    "category": "Submachine_Guns",
+    "game": "BO2",
+    "bytes": 13861,
+    "sha256": "de9c3140e47b393629da2f98685504da37ef3f64e9611fa7801289ee8c08e488"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Unusable_Weapons/M9.md",
+    "title": "Call of Duty: Black Ops II (2012) - M9",
+    "category": "Unusable_Weapons",
+    "game": "BO2",
+    "bytes": 12832,
+    "sha256": "020bfb228447139bded791b110bc39b5597795eff593f722ec9f2592528c4eec"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Unusable_Weapons/Path_of_Sorrows.md",
+    "title": "Call of Duty: Black Ops II (2012) - Path of Sorrows",
+    "category": "Unusable_Weapons",
+    "game": "BO2",
+    "bytes": 13322,
+    "sha256": "2f5494894b607a8ed65664f8e6cd3b6f0a80ebd60d4dd3521386b9fab602cd82"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Zombies_Weapons/M1927.md",
+    "title": "Call of Duty: Black Ops II (2012) - M1927",
+    "category": "Zombies_Weapons",
+    "game": "BO2",
+    "bytes": 9347,
+    "sha256": "0ddd135c769fbf2ee816b3b61e2c544a7e22775417f187987adcfccc8132756f"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Zombies_Weapons/MG0815.md",
+    "title": "Call of Duty: Black Ops II (2012) - MG08/15",
+    "category": "Zombies_Weapons",
+    "game": "BO2",
+    "bytes": 3660,
+    "sha256": "c9cd7da7865891d7d7d5c708e97e45db00466c97a886a8ae337a0373c3cfbde7"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Zombies_Weapons/Mauser_C96.md",
+    "title": "Call of Duty: Black Ops II (2012) - Mauser C96",
+    "category": "Zombies_Weapons",
+    "game": "BO2",
+    "bytes": 6518,
+    "sha256": "3c8f1e2e713cdccecd60986f10931438e73f2e38bea9ffc77f6935029cb178dd"
+  },
+  {
+    "filepath": "BO2/WEAPONS/Zombies_Weapons/Remington_New_Model_Army.md",
+    "title": "Call of Duty: Black Ops II (2012) - Remington New Model Army",
+    "category": "Zombies_Weapons",
+    "game": "BO2",
+    "bytes": 3697,
+    "sha256": "9b24c44088e57804d3c39e5f950a401f3497ee66e6723fa052039926ae328a2e"
+  }
+]
